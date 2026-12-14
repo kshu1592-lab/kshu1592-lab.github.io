@@ -7,7 +7,7 @@
 <meta property="og:image" content="https://kshu1592-lab.github.io/hero-m.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Noto+Serif+SC:wght@400;500&family=Noto+Serif+JP:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Noto+Serif+SC:wght@400;500&family=Noto+Serif+JP:wght@400;500&family=Noto+Serif+TC:wght@400;500&display=swap" rel="stylesheet">
 <style>
 /* scale: 8 16 24 40 64 112 · type: 13 / 15 / 17 / 22 / 30 */
 :root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#111,#eee);--mute:light-dark(#6b6b6b,#9b9b9b);--line:light-dark(#e6e6e6,#2a2a2a);--ph:light-dark(#f2f2f2,#1c1c1c)}
@@ -16,7 +16,8 @@
 html{scroll-padding-top:64px;background:light-dark(#f4f4f4,#000)}
 body{margin:0 auto;max-width:480px;background:var(--bg);color:var(--ink);font:400 15px/1.9 "Noto Serif SC","Songti SC",serif;letter-spacing:.02em;overflow-x:clip;-webkit-font-smoothing:antialiased}
 html.ja body{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif}
-html.zh [data-l=ja],html.ja [data-l=zh]{display:none}
+html.zh [data-l=ja],html.zh [data-l=tw],html.tw [data-l=zh],html.tw [data-l=ja],html.ja [data-l=zh],html.ja [data-l=tw]{display:none}
+html.tw body{font-family:"Noto Serif TC","PingFang TC","Songti TC",serif}
 h1,h2,h3{font-weight:400;margin:0;line-height:1.5;letter-spacing:.04em}
 p{margin:0}
 a{color:inherit;text-underline-offset:4px}
@@ -35,7 +36,7 @@ header .w{display:flex;justify-content:space-between;align-items:center;height:5
 .mark{display:flex;align-items:center;min-height:44px;text-decoration:none;color:var(--ink)}
 .logo{display:block;height:20px;width:auto}
 .lang{display:flex}
-.lang button{font:inherit;font-size:13px;letter-spacing:.06em;color:var(--mute);background:none;border:0;padding:0 12px;min-height:44px;cursor:pointer}
+.lang button{font:inherit;font-size:13px;letter-spacing:.06em;color:var(--mute);background:none;border:0;padding:0 8px;min-height:44px;cursor:pointer}
 .lang button[aria-pressed=true]{color:var(--ink)}
 .lang button:focus-visible{outline:1px solid var(--ink);outline-offset:-6px}
 </style>
@@ -70,7 +71,8 @@ header .w{display:flex;justify-content:space-between;align-items:center;height:5
 </defs>
 </svg></a>
     <div class="lang" role="group" aria-label="Language">
-      <button id="b-zh" lang="zh-CN" aria-pressed="true">中文</button>
+      <button id="b-zh" lang="zh-CN" aria-pressed="true">简体</button>
+      <button id="b-tw" lang="zh-TW" aria-pressed="false">繁體</button>
       <button id="b-ja" lang="ja" aria-pressed="false">日本語</button>
     </div>
   </div>
@@ -87,9 +89,9 @@ header .w{display:flex;justify-content:space-between;align-items:center;height:5
   <img class="ph" src="hero-m.jpg" width="1080" height="1350" alt="yymmdd Perfume Hand Cream" fetchpriority="high">
   <div class="w">
     <p class="en">All Your Moments Become Memories.</p>
-    <h1 data-l="zh">每一段记忆，都有一个日期。</h1>
+    <h1 data-l="zh">每一段记忆，都有一个日期。</h1><h1 data-l="tw">每一段記憶，都有一個日期。</h1>
     <h1 data-l="ja">すべての記憶には、ひとつの日付がある。</h1>
-    <p class="sub" data-l="zh">生日、初次相遇、告别的那天。那些写成数字的日子，与香气一起留下。</p>
+    <p class="sub" data-l="zh">生日、初次相遇、告别的那天。那些写成数字的日子，与香气一起留下。</p><p class="sub" data-l="tw">生日、初次相遇、告別的那天。那些寫成數字的日子，與香氣一起留下。</p>
     <p class="sub" data-l="ja">誕生日、はじめて出会った日、さよならの日。数字で記されたあの日を、香りとともに。</p>
   </div>
 </section>
@@ -105,11 +107,11 @@ header .w{display:flex;justify-content:space-between;align-items:center;height:5
   <div class="w">
     <img class="ph" src="hc-1.jpg" width="438" height="565" loading="lazy" alt="">
     <div>
-      <h2 data-l="zh">每一天，终将成为记忆。</h2>
+      <h2 data-l="zh">每一天，终将成为记忆。</h2><h2 data-l="tw">每一天，終將成為記憶。</h2>
       <h2 data-l="ja">すべての日は、記憶になる。</h2>
-      <p data-l="zh">YYMMDD 是一个记住日期的品牌。你的生日、初次相遇、最后的道别、新的开始——那些被写成数字的日子，会随着香气重新鲜活起来。</p>
+      <p data-l="zh">YYMMDD 是一个记住日期的品牌。你的生日、初次相遇、最后的道别、新的开始——那些被写成数字的日子，会随着香气重新鲜活起来。</p><p data-l="tw">YYMMDD 是一個記住日期的品牌。你的生日、初次相遇、最後的道別、新的開始——那些被寫成數字的日子，會隨著香氣重新鮮活起來。</p>
       <p data-l="ja">YYMMDDは、日付を記憶するブランドです。誕生日、はじめての出会い、最後のさよなら、新しいはじまり。数字で記されたあの日が、香りとともにふたたびよみがえります。</p>
-      <p data-l="zh">香气能唤回旧日的风景，也能唤醒被遗忘的心情。YYMMDD 将日期与香气相连，替你把记忆好好留存。</p>
+      <p data-l="zh">香气能唤回旧日的风景，也能唤醒被遗忘的心情。YYMMDD 将日期与香气相连，替你把记忆好好留存。</p><p data-l="tw">香氣能喚回舊日的風景，也能喚醒被遺忘的心情。YYMMDD 將日期與香氣相連，替你把記憶好好留存。</p>
       <p data-l="ja">香りは、遠い日の景色を呼び戻し、忘れていた気持ちを目覚めさせます。YYMMDDは日付と香りを結び、あなたの記憶をそっと留めておきます。</p>
     </div>
   </div>
@@ -126,14 +128,14 @@ header .w{display:flex;justify-content:space-between;align-items:center;height:5
 </style>
 <section class="hands" id="hands">
   <div class="w">
-    <h2 data-l="zh"><span>纪念品，会被收进抽屉。</span>而它，每天都会触到你的手。</h2>
+    <h2 data-l="zh"><span>纪念品，会被收进抽屉。</span>而它，每天都会触到你的手。</h2><h2 data-l="tw"><span>紀念品，會被收進抽屜。</span>而它，每天都會觸到你的手。</h2>
     <h2 data-l="ja"><span>記念品は、引き出しにしまわれる。</span>これは、毎日、手にふれる。</h2>
-    <p class="body" data-l="zh">相框、信件，终究会被放在某个角落。双手却不同，一天要用上几十次。每一次，都在不经意间，再次触碰那一天。</p>
+    <p class="body" data-l="zh">相框、信件，终究会被放在某个角落。双手却不同，一天要用上几十次。每一次，都在不经意间，再次触碰那一天。</p><p class="body" data-l="tw">相框、信件，終究會被放在某個角落。雙手卻不同，一天要用上幾十次。每一次，都在不經意間，再次觸碰那一天。</p>
     <p class="body" data-l="ja">写真立ても手紙も、いつかはどこかにしまわれます。けれど手は、一日に何十回も使うもの。そのたびに、何気なくあの日にふれることになります。</p>
     <ul>
-      <li><b class="en">366</b><span data-l="zh">一年中的每一个日期，包括 2 月 29 日。</span><span data-l="ja">一年のすべての日付。2月29日も。</span></li>
-      <li><b class="en">Chapter</b><span data-l="zh">四种香气，选择那一天的空气。</span><span data-l="ja">4つの香りから、あの日の空気を選ぶ。</span></li>
-      <li><b class="en">Label</b><span data-l="zh">在门店，店员会为你现场贴上所选日期的标签。</span><span data-l="ja">ストアでは、選んだ日付のラベルをその場でお貼りします。</span></li>
+      <li><b class="en">366</b><span data-l="zh">一年中的每一个日期，包括 2 月 29 日。</span><span data-l="tw">一年中的每一個日期，包括 2 月 29 日。</span><span data-l="ja">一年のすべての日付。2月29日も。</span></li>
+      <li><b class="en">Chapter</b><span data-l="zh">四种香气，选择那一天的空气。</span><span data-l="tw">四種香氣，選擇那一天的空氣。</span><span data-l="ja">4つの香りから、あの日の空気を選ぶ。</span></li>
+      <li><b class="en">Label</b><span data-l="zh">在门店，店员会为你现场贴上所选日期的标签。</span><span data-l="tw">在門市，店員會為你現場貼上所選日期的標籤。</span><span data-l="ja">ストアでは、選んだ日付のラベルをその場でお貼りします。</span></li>
     </ul>
   </div>
 </section>
@@ -165,9 +167,9 @@ header .w{display:flex;justify-content:space-between;align-items:center;height:5
 </style>
 <section class="scents" id="scents">
   <div class="w">
-    <h2 data-l="zh">同一个日期，香气也各不相同。</h2>
+    <h2 data-l="zh">同一个日期，香气也各不相同。</h2><h2 data-l="tw">同一個日期，香氣也各不相同。</h2>
     <h2 data-l="ja">同じ日付でも、香りはそれぞれ。</h2>
-    <p class="lead" data-l="zh">那一天是什么样的空气，你最清楚。</p>
+    <p class="lead" data-l="zh">那一天是什么样的空气，你最清楚。</p><p class="lead" data-l="tw">那一天是什麼樣的空氣，你最清楚。</p>
     <p class="lead" data-l="ja">あの日がどんな空気だったかは、あなたがいちばん知っています。</p>
     <div class="ch" id="ch"></div>
   </div>
@@ -191,28 +193,28 @@ header .w{display:flex;justify-content:space-between;align-items:center;height:5
 </style>
 <section class="prod" id="products">
   <div class="w">
-    <h2 data-l="zh">产品</h2>
+    <h2 data-l="zh">产品</h2><h2 data-l="tw">產品</h2>
     <h2 data-l="ja">プロダクト</h2>
     <div class="pl">
       <div>
         <img class="ph" src="hc-4.jpg" width="438" height="565" loading="lazy" alt="Perfume Hand Cream">
-        <b data-l="zh">香氛护手霜</b><b data-l="ja">パフューム ハンドクリーム</b>
+        <b data-l="zh">香氛护手霜</b><b data-l="tw">香氛護手霜</b><b data-l="ja">パフューム ハンドクリーム</b>
         <p class="s en">Perfume Hand Cream · 50 g</p>
-        <p data-l="zh">366 个日期，四种香气。留住日期的护手霜。</p>
+        <p data-l="zh">366 个日期，四种香气。留住日期的护手霜。</p><p data-l="tw">366 個日期，四種香氣。留住日期的護手霜。</p>
         <p data-l="ja">366の日付と、4つの香り。日付を残すハンドクリーム。</p>
       </div>
       <div>
         <img class="ph wb" src="spray.jpg" width="800" height="800" loading="lazy" alt="Room & Linen Spray">
-        <b data-l="zh">室内与织物香氛喷雾</b><b data-l="ja">ルーム＆リネン スプレー</b>
+        <b data-l="zh">室内与织物香氛喷雾</b><b data-l="tw">室內與織物香氛噴霧</b><b data-l="ja">ルーム＆リネン スプレー</b>
         <p class="s en">Room &amp; Linen Spray · 80 ml · Chapter 01</p>
-        <p data-l="zh">这一次，不留在指尖，而是留在空间里。</p>
+        <p data-l="zh">这一次，不留在指尖，而是留在空间里。</p><p data-l="tw">這一次，不留在指尖，而是留在空間裡。</p>
         <p data-l="ja">今度は指先ではなく、空間に残す。</p>
       </div>
       <div>
         <img class="ph" src="hc-5.jpg" width="438" height="565" loading="lazy" alt="Gift">
-        <b data-l="zh">礼盒</b><b data-l="ja">ギフトセット</b>
+        <b data-l="zh">礼盒</b><b data-l="tw">禮盒</b><b data-l="ja">ギフトセット</b>
         <p class="s en">Gift</p>
-        <p data-l="zh">护手霜与室内喷雾，装进同一个盒子。</p>
+        <p data-l="zh">护手霜与室内喷雾，装进同一个盒子。</p><p data-l="tw">護手霜與室內香氛噴霧，裝進同一個盒子。</p>
         <p data-l="ja">ハンドクリームとルームスプレーを、ひとつの箱に。</p>
       </div>
     </div>
@@ -256,7 +258,7 @@ footer p{font-size:13px;color:#9b9b9b;line-height:2}
 </clipPath>
 </defs>
 </svg></p>
-      <p data-l="zh">济州门店 · Jeju, Korea<br>线上商店仅支持韩国境内配送。</p>
+      <p data-l="zh">济州门店 · Jeju, Korea<br>线上商店仅支持韩国境内配送。</p><p data-l="tw">濟州門市 · Jeju, Korea<br>線上商店僅限韓國境內配送。</p>
       <p data-l="ja">済州ストア · Jeju, Korea<br>オンラインストアの配送は韓国国内のみです。</p>
     </div>
     <p><a href="https://yymmdd.co.kr/">yymmdd.co.kr</a>　<a href="https://www.instagram.com/yymmdd.kr/">@yymmdd.kr</a></p>
@@ -267,21 +269,22 @@ footer p{font-size:13px;color:#9b9b9b;line-height:2}
 {
 /* 이미지: yymmdd.co.kr(카페24) 원본을 img/ 폴더에 저장해 사용 */
 const C=[
- {n:'01',e:'Citrus',zh:['明亮清透的柑橘','清新的绿叶调与酸甜橙香，交织明媚的木兰与玫瑰，最后以柔和的木质香收尾。',['橙'],['木兰','玫瑰','绿叶调','薄荷'],['琥珀','麝香','雪松','香根草','广藿香']],ja:['明るく澄んだシトラス','みずみずしいグリーンと爽やかなオレンジに、華やかなマグノリアとローズが重なり、やわらかなウッディへと落ち着きます。',['オレンジ'],['マグノリア','ローズ','グリーンノート','ペパーミント'],['アンバー','ムスク','シダーウッド','ベチバー','パチュリ']]},
- {n:'02',e:'Woody',zh:['温暖深邃的木质','柠檬与佛手柑的清爽之上，松木、橙花与玫瑰优雅掠过，香草的余韵深深留存。',['柠檬','佛手柑'],['松木','橙花','玫瑰'],['麝香','琥珀','檀香','香草']],ja:['あたたかく深いウッド','レモンとベルガモットの清涼感に、パイン、ネロリ、ローズが優雅にかすめ、バニラの余韻が深く残ります。',['レモン','ベルガモット'],['パイン','ネロリ','ローズ'],['ムスク','アンバー','サンダルウッド','バニラ']]},
- {n:'03',e:'Musk',zh:['柔软温暖的麝香','橙的清新之中，茉莉、铃兰与松木温润叠加，麝香与琥珀轻柔包裹。',['橙'],['茉莉','铃兰','松木','茶树','绿叶调'],['麝香','广藿香','琥珀']],ja:['やわらかく包みこむムスク','オレンジの軽やかさに、ジャスミン、ミュゲ、パインがしっとりと重なり、ムスクとアンバーがやさしく包みこみます。',['オレンジ'],['ジャスミン','ミュゲ','パイン','ティーツリー','グリーンノート'],['ムスク','パチュリ','アンバー']]},
- {n:'04',e:'Floral',zh:['淡雅优美的花香','覆盆子与蜜桃的甜美之上，玫瑰与紫罗兰粉感晕开，麝香与檀香温暖收尾。',['覆盆子','蜜桃','苹果','橙'],['玫瑰','铃兰','绿叶调','紫罗兰'],['麝香','香根草','愈创木','檀香','广藿香','香草']],ja:['ほのかで優雅なフローラル','ラズベリーとピーチの甘さに、ローズとバイオレットがパウダリーに広がり、ムスクとサンダルウッドがあたたかく締めくくります。',['ラズベリー','ピーチ','アップル','オレンジ'],['ローズ','ミュゲ','グリーンノート','バイオレット'],['ムスク','ベチバー','ガイアックウッド','サンダルウッド','パチュリ','バニラ']]}
+ {n:'01',e:'Citrus',zh:['明亮清透的柑橘','清新的绿叶调与酸甜橙香，交织明媚的木兰与玫瑰，最后以柔和的木质香收尾。',['橙'],['木兰','玫瑰','绿叶调','薄荷'],['琥珀','麝香','雪松','香根草','广藿香']],tw:['明亮清透的柑橘','清新的綠葉調與酸甜橙香，交織明媚的木蘭與玫瑰，最後以柔和的木質香收尾。',['橙'],['木蘭','玫瑰','綠葉調','薄荷'],['琥珀','麝香','雪松','香根草','廣藿香']],ja:['明るく澄んだシトラス','みずみずしいグリーンと爽やかなオレンジに、華やかなマグノリアとローズが重なり、やわらかなウッディへと落ち着きます。',['オレンジ'],['マグノリア','ローズ','グリーンノート','ペパーミント'],['アンバー','ムスク','シダーウッド','ベチバー','パチュリ']]},
+ {n:'02',e:'Woody',zh:['温暖深邃的木质','柠檬与佛手柑的清爽之上，松木、橙花与玫瑰优雅掠过，香草的余韵深深留存。',['柠檬','佛手柑'],['松木','橙花','玫瑰'],['麝香','琥珀','檀香','香草']],tw:['溫暖深邃的木質','檸檬與佛手柑的清爽之上，松木、橙花與玫瑰優雅掠過，香草的餘韻深深留存。',['檸檬','佛手柑'],['松木','橙花','玫瑰'],['麝香','琥珀','檀香','香草']],ja:['あたたかく深いウッド','レモンとベルガモットの清涼感に、パイン、ネロリ、ローズが優雅にかすめ、バニラの余韻が深く残ります。',['レモン','ベルガモット'],['パイン','ネロリ','ローズ'],['ムスク','アンバー','サンダルウッド','バニラ']]},
+ {n:'03',e:'Musk',zh:['柔软温暖的麝香','橙的清新之中，茉莉、铃兰与松木温润叠加，麝香与琥珀轻柔包裹。',['橙'],['茉莉','铃兰','松木','茶树','绿叶调'],['麝香','广藿香','琥珀']],tw:['柔軟溫暖的麝香','橙的清新之中，茉莉、鈴蘭與松木溫潤疊加，麝香與琥珀輕柔包裹。',['橙'],['茉莉','鈴蘭','松木','茶樹','綠葉調'],['麝香','廣藿香','琥珀']],ja:['やわらかく包みこむムスク','オレンジの軽やかさに、ジャスミン、ミュゲ、パインがしっとりと重なり、ムスクとアンバーがやさしく包みこみます。',['オレンジ'],['ジャスミン','ミュゲ','パイン','ティーツリー','グリーンノート'],['ムスク','パチュリ','アンバー']]},
+ {n:'04',e:'Floral',zh:['淡雅优美的花香','覆盆子与蜜桃的甜美之上，玫瑰与紫罗兰粉感晕开，麝香与檀香温暖收尾。',['覆盆子','蜜桃','苹果','橙'],['玫瑰','铃兰','绿叶调','紫罗兰'],['麝香','香根草','愈创木','檀香','广藿香','香草']],tw:['淡雅優美的花香','覆盆子與蜜桃的甜美之上，玫瑰與紫羅蘭粉感暈開，麝香與檀香溫暖收尾。',['覆盆子','蜜桃','蘋果','橙'],['玫瑰','鈴蘭','綠葉調','紫羅蘭'],['麝香','香根草','愈創木','檀香','廣藿香','香草']],ja:['ほのかで優雅なフローラル','ラズベリーとピーチの甘さに、ローズとバイオレットがパウダリーに広がり、ムスクとサンダルウッドがあたたかく締めくくります。',['ラズベリー','ピーチ','アップル','オレンジ'],['ローズ','ミュゲ','グリーンノート','バイオレット'],['ムスク','ベチバー','ガイアックウッド','サンダルウッド','パチュリ','バニラ']]}
 ];
-const L={zh:['前调','中调','后调'],ja:['トップ','ミドル','ベース']};
-const card=(c,l)=>{const x=c[l];return `<article data-l="${l}"><div class="t en"><b>${c.e}</b><span>Chapter ${c.n}</span></div><div><h3>${x[0]}</h3><p class="d">${x[1]}</p></div><dl>${L[l].map((t,i)=>`<dt>${t}</dt><dd>${x[i+2].join(l=='zh'?'、':'・')}</dd>`).join('')}</dl></article>`};
-document.getElementById('ch').innerHTML=C.map(c=>card(c,'zh')+card(c,'ja')).join('');
+const L={zh:['前调','中调','后调'],tw:['前調','中調','後調'],ja:['トップ','ミドル','ベース']};
+const card=(c,l)=>{const x=c[l];return `<article data-l="${l}"><div class="t en"><b>${c.e}</b><span>Chapter ${c.n}</span></div><div><h3>${x[0]}</h3><p class="d">${x[1]}</p></div><dl>${L[l].map((t,i)=>`<dt>${t}</dt><dd>${x[i+2].join(l=='ja'?'・':'、')}</dd>`).join('')}</dl></article>`};
+document.getElementById('ch').innerHTML=C.map(c=>card(c,'zh')+card(c,'tw')+card(c,'ja')).join('');
 
-const setLang=l=>{const h=document.documentElement;h.className=l;h.lang=l=='zh'?'zh-CN':'ja';document.getElementById('b-zh').setAttribute('aria-pressed',l=='zh');document.getElementById('b-ja').setAttribute('aria-pressed',l=='ja');document.title=l=='zh'?'yymmdd · 中文':'yymmdd · 日本語'};
-const fromHash=()=>{const h=location.hash.slice(1);if(h=='ja'||h=='zh'){setLang(h);return true}return false};
-if(!fromHash())setLang((navigator.language||'').toLowerCase().startsWith('ja')?'ja':'zh');
+const LG={zh:['zh-CN','yymmdd · 简体中文'],tw:['zh-TW','yymmdd · 繁體中文'],ja:['ja','yymmdd · 日本語']};
+const setLang=l=>{const h=document.documentElement;h.className=l;h.lang=LG[l][0];for(const k in LG)document.getElementById('b-'+k).setAttribute('aria-pressed',k==l);document.title=LG[l][1]};
+const fromHash=()=>{const h=location.hash.slice(1);if(LG[h]){setLang(h);return true}return false};
+const nav=(navigator.language||'').toLowerCase();
+if(!fromHash())setLang(nav.startsWith('ja')?'ja':/^zh-(tw|hk|mo|hant)/.test(nav)?'tw':'zh');
 addEventListener('hashchange',fromHash);
-document.getElementById('b-zh').addEventListener('click',()=>{setLang('zh');try{history.replaceState(null,'','#zh')}catch(e){}});
-document.getElementById('b-ja').addEventListener('click',()=>{setLang('ja');try{history.replaceState(null,'','#ja')}catch(e){}});
+for(const k in LG)document.getElementById('b-'+k).addEventListener('click',()=>{setLang(k);try{history.replaceState(null,'','#'+k)}catch(e){}});
 }
 </script>
 </body>
