@@ -3,288 +3,300 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>yymmdd 中文 日本語</title>
+<title>yymmdd</title>
+<meta property="og:title" content="yymmdd">
 <meta property="og:image" content="https://kshu1592-lab.github.io/hero-m.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Noto+Serif+SC:wght@400;500&family=Noto+Serif+JP:wght@400;500&family=Noto+Serif+TC:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600&family=Cormorant+Garamond:wght@300;400;700&family=Inter:wght@400;500&family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+JP:wght@300&family=Noto+Sans+SC:wght@300&family=Noto+Sans+TC:wght@300&family=Noto+Serif+JP:wght@300;700&family=Noto+Serif+SC:wght@300;700&display=swap" rel="stylesheet">
 <style>
-/* scale: 8 16 24 40 64 112 · type: 13 / 15 / 17 / 22 / 30 */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#111,#eee);--mute:light-dark(#6b6b6b,#9b9b9b);--line:light-dark(#e6e6e6,#2a2a2a);--ph:light-dark(#f2f2f2,#1c1c1c)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--ink:#111;--mute:#6b6b6b;--ph:#e8e8e8;--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",sans-serif}
+html.tw{--serif:"LXGW WenKai TC","Noto Serif TC",serif;--sans:"Noto Sans TC",sans-serif}
+html.ja{--serif:"Noto Serif JP",serif;--sans:"Noto Sans JP",sans-serif}
+html.zh [data-l=tw],html.zh [data-l=ja],html.tw [data-l=zh],html.tw [data-l=ja],html.ja [data-l=zh],html.ja [data-l=tw]{display:none}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:64px;background:light-dark(#f4f4f4,#000)}
-body{margin:0 auto;max-width:480px;background:var(--bg);color:var(--ink);font:400 15px/1.9 "Noto Serif SC","Songti SC",serif;letter-spacing:.02em;overflow-x:clip;-webkit-font-smoothing:antialiased}
-html.ja body{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif}
-html.zh [data-l=ja],html.zh [data-l=tw],html.tw [data-l=zh],html.tw [data-l=ja],html.ja [data-l=zh],html.ja [data-l=tw]{display:none}
-html.tw body{font-family:"Noto Serif TC","PingFang TC","Songti TC",serif}
-h1,h2,h3{font-weight:400;margin:0;line-height:1.5;letter-spacing:.04em}
-p{margin:0}
-a{color:inherit;text-underline-offset:4px}
-::selection{background:var(--ink);color:var(--bg)}
-.en{font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:.02em}
-.w{padding-inline:24px}
-.ph{display:block;width:100%;height:auto;background:var(--ph);object-fit:cover;color:transparent}
+html{background:#f4f4f4;scroll-padding-top:60px}
+body{margin:0 auto;max-width:480px;background:#fff;color:var(--ink);font:300 12px/1.9 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,h4,p,dl,dd{margin:0;font-weight:inherit}
+a{color:inherit}
+img{display:block;width:100%;height:auto;object-fit:cover;background:var(--ph)}
+.en,.lab,.fk,.pn,.meta,.nav a,.ext a{font-family:"Cormorant Garamond",Georgia,serif}
+.lab{font-size:13px;font-weight:400;letter-spacing:.12em;color:var(--mute)}
+.cap{text-align:center;font:400 11px/1 Inter,sans-serif;letter-spacing:.02em;padding:14px 24px 40px}
+.serif{font-family:var(--serif);font-weight:300;line-height:1.5}
+.mute{color:var(--mute)}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:1px solid var(--ink);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-header .w{display:flex;justify-content:space-between;align-items:center;height:56px}
-.mark{display:flex;align-items:center;min-height:44px;text-decoration:none;color:var(--ink)}
-.logo{display:block;height:20px;width:auto}
-.lang{display:flex}
-.lang button{font:inherit;font-size:13px;letter-spacing:.06em;color:var(--mute);background:none;border:0;padding:0 8px;min-height:44px;cursor:pointer}
-.lang button[aria-pressed=true]{color:var(--ink)}
-.lang button:focus-visible{outline:1px solid var(--ink);outline-offset:-6px}
+.hd{position:sticky;top:0;z-index:5;background:#fff;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:6px 12px}
+.hd .ib{width:44px;height:44px;display:grid;place-items:center}
+.hd .logo{height:21px;width:auto;display:block}
+.hd .lg{justify-self:end;font:400 12px Inter,sans-serif;letter-spacing:.04em;min-height:44px;padding:0 12px}
 </style>
-<header>
-  <div class="w">
-    <a class="mark" href="#top"><svg class="logo" width="132" height="29" role="img" aria-label="yymmdd" viewBox="0 0 132 29" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g clip-path="url(#clip0_0_96)">
-<path d="M110.115 20.1601V0H109L105.377 1.05878V1.98749H107.652V7.57117C107.178 7.46392 106.72 7.38178 106.275 7.32473C105.83 7.26768 105.411 7.23802 105.014 7.23802C102.743 7.23802 100.901 7.97049 99.4845 9.43544C98.0686 10.9004 97.3617 12.8126 97.3617 15.172C97.3617 17.2028 97.8998 18.8686 98.9783 20.1692C100.055 21.4699 101.425 22.1202 103.087 22.1202C103.89 22.1202 104.658 21.9765 105.393 21.6844C106.127 21.3946 106.881 20.9405 107.652 20.3221V21.8601H112.044V20.7876L110.623 20.6416L110.115 20.1624V20.1601ZM107.65 19.2177C107.089 19.5646 106.542 19.8247 106.006 19.9935C105.47 20.1624 104.941 20.2468 104.419 20.2468C103.067 20.2468 101.986 19.7448 101.179 18.7385C100.372 17.7322 99.968 16.3745 99.968 14.6632C99.968 12.8263 100.433 11.3476 101.366 10.225C102.298 9.10229 103.523 8.54324 105.039 8.54324C105.377 8.54324 105.762 8.58431 106.191 8.66646C106.619 8.7486 107.105 8.86726 107.648 9.02242V19.2177H107.65Z" fill="currentColor"/>
-<path d="M130.573 20.4294V0H129.145V1.42844H126.29V2.85687H127.718V10.4303H126.29V11.8588H127.718V17.5725H126.29V19.0009H127.718V21.8578H132V20.4294H130.573Z" fill="currentColor"/>
-<path d="M126.29 19.0009H124.863V20.4294H126.29V19.0009Z" fill="currentColor"/>
-<path d="M120.581 19.0009H119.153V10.4303H120.581V9.00189H124.863V7.57346H119.153V9.00189H117.726V10.4303H116.299V19.0009H117.726V20.4294H119.153V21.8578H124.863V20.4294H120.581V19.0009Z" fill="currentColor"/>
-<path d="M126.29 9.00189H124.863V10.4303H126.29V9.00189Z" fill="currentColor"/>
-<path d="M59.9575 20.1601V11.8496C59.9575 10.4486 59.6246 9.35785 58.9565 8.57974C58.2907 7.80163 57.3581 7.41144 56.1587 7.41144C55.5796 7.41144 54.8704 7.57573 54.029 7.90432C53.1876 8.2329 52.198 8.73491 51.0579 9.41262C50.7205 8.75545 50.2736 8.258 49.7172 7.91801C49.1608 7.58029 48.5224 7.41144 47.7973 7.41144C47.1976 7.41144 46.5135 7.55748 45.7474 7.84727C44.979 8.13707 44.0783 8.58659 43.0454 9.19584V7.57117H41.9144L38.4645 8.62994V9.55866H40.5805V20.1601L40.0743 20.6393L38.4645 20.7853V21.8578H44.9721V20.7853L43.5516 20.6393L43.0454 20.1601V10.3573C43.7021 10.0287 44.3086 9.78456 44.865 9.62483C45.4213 9.4651 45.9389 9.38524 46.4223 9.38524C47.3116 9.38524 47.9706 9.63396 48.4015 10.1314C48.8302 10.6288 49.0468 11.4001 49.0468 12.4452V20.1601L48.5383 20.6393L47.1041 20.7853V21.8578H53.4385V20.7853L52.0339 20.6393L51.5117 20.1601V10.3573C52.1775 10.0287 52.7909 9.78456 53.345 9.62483C53.9013 9.4651 54.4053 9.38524 54.859 9.38524C55.7665 9.38524 56.4392 9.63168 56.8724 10.1246C57.3079 10.6174 57.5246 11.391 57.5246 12.4452V20.1601L56.9887 20.6393L55.5978 20.7853V21.8578H62.0758V20.7853L60.4956 20.6393L59.9598 20.1601H59.9575Z" fill="currentColor"/>
-<path d="M73.5565 10.4303H72.1292V11.8588H73.5565V10.4303Z" fill="currentColor"/>
-<path d="M70.7017 7.57346H69.2743V9.00189H66.4196V10.4303H67.8469V20.4294H66.4196V21.8578H72.1291V20.4294H70.7017V13.2872H72.1291V11.8588H70.7017V7.57346Z" fill="currentColor"/>
-<path d="M74.9839 9.00189H73.5565V10.4303H74.9839V9.00189Z" fill="currentColor"/>
-<path d="M83.5483 10.4303H82.1209V11.8588H83.5483V10.4303Z" fill="currentColor"/>
-<path d="M90.6876 9.00189H89.2579V7.57346H84.9757V9.00189H87.8305V20.4294H86.4031V21.8578H92.1127V20.4294H90.6876V9.00189Z" fill="currentColor"/>
-<path d="M80.6935 9.00189H79.2661V7.57346H74.9839V9.00189H77.8387V20.4294H76.4113V21.8578H82.1209V20.4294H80.6935V13.2872H82.1209V11.8588H80.6935V9.00189Z" fill="currentColor"/>
-<path d="M84.9757 9.00189H83.5483V10.4303H84.9757V9.00189Z" fill="currentColor"/>
-<path d="M9.94389 8.67332L11.5514 8.78969L11.784 9.26888L8.07414 18.5081L4.50793 9.26888L4.87048 8.78969L6.43697 8.67332V7.57118H0V8.67332L1.81275 8.84674L6.79952 21.7415C6.45065 22.7181 6.07214 23.5875 5.6617 24.3519C5.25127 25.1163 4.82943 25.7301 4.39392 26.1933L1.53913 25.0615C1.28831 25.3034 1.09677 25.559 0.966799 25.8305C0.836828 26.1021 0.770703 26.3805 0.770703 26.6725C0.770703 27.1654 0.959958 27.5647 1.33619 27.8682C1.71242 28.174 2.2095 28.3246 2.82971 28.3246C3.75775 28.3246 4.59686 27.9298 5.3516 27.1426C6.10406 26.3531 6.84512 25.0844 7.57022 23.3342L13.5124 8.9015L15.2362 8.66875V7.56662H9.94617V8.66875L9.94389 8.67332Z" fill="currentColor"/>
-<path d="M26.27 16.1441H24.8426V11.8588H23.4152V9.00189H24.8426V7.57346H19.1331V9.00189H20.5605V11.8588H21.9878V16.1441H23.4152V19.0009H24.8426V24.7147H26.27V21.8578H27.6974V19.0009H26.27V16.1441Z" fill="currentColor"/>
-<path d="M23.4152 26.1431H21.9878H20.5604V29H23.4152V27.5716H24.8426V24.7147H23.4152V26.1431Z" fill="currentColor"/>
-<path d="M29.1248 9.00189H30.5522V11.8588H31.9796V9.00189H33.407V7.57346H29.1248V9.00189Z" fill="currentColor"/>
-<path d="M30.5522 11.8588H29.1248V16.1441H30.5522V11.8588Z" fill="currentColor"/>
-<path d="M29.1248 16.1441H27.6974V19.0009H29.1248V16.1441Z" fill="currentColor"/>
-</g>
-<defs>
-<clipPath id="clip0_0_96">
-<rect width="132" height="29" fill="white"/>
-</clipPath>
-</defs>
-</svg></a>
-    <div class="lang" role="group" aria-label="Language">
-      <button id="b-zh" lang="zh-CN" aria-pressed="true">简体</button>
-      <button id="b-tw" lang="zh-TW" aria-pressed="false">繁體</button>
-      <button id="b-ja" lang="ja" aria-pressed="false">日本語</button>
-    </div>
-  </div>
+<header class="hd">
+  <button class="ib" id="open" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 7h18M3 12h18M3 17h18" stroke="#111"/></svg></button>
+  <a href="#top" aria-label="yymmdd" data-go="top"><svg class="logo" role="img" aria-label="yymmdd" width="132" height="29" viewBox="0 0 132 29" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_0_96)"><path d="M110.115 20.1601V0H109L105.377 1.05878V1.98749H107.652V7.57117C107.178 7.46392 106.72 7.38178 106.275 7.32473C105.83 7.26768 105.411 7.23802 105.014 7.23802C102.743 7.23802 100.901 7.97049 99.4845 9.43544C98.0686 10.9004 97.3617 12.8126 97.3617 15.172C97.3617 17.2028 97.8998 18.8686 98.9783 20.1692C100.055 21.4699 101.425 22.1202 103.087 22.1202C103.89 22.1202 104.658 21.9765 105.393 21.6844C106.127 21.3946 106.881 20.9405 107.652 20.3221V21.8601H112.044V20.7876L110.623 20.6416L110.115 20.1624V20.1601ZM107.65 19.2177C107.089 19.5646 106.542 19.8247 106.006 19.9935C105.47 20.1624 104.941 20.2468 104.419 20.2468C103.067 20.2468 101.986 19.7448 101.179 18.7385C100.372 17.7322 99.968 16.3745 99.968 14.6632C99.968 12.8263 100.433 11.3476 101.366 10.225C102.298 9.10229 103.523 8.54324 105.039 8.54324C105.377 8.54324 105.762 8.58431 106.191 8.66646C106.619 8.7486 107.105 8.86726 107.648 9.02242V19.2177H107.65Z" fill="currentColor"/><path d="M130.573 20.4294V0H129.145V1.42844H126.29V2.85687H127.718V10.4303H126.29V11.8588H127.718V17.5725H126.29V19.0009H127.718V21.8578H132V20.4294H130.573Z" fill="currentColor"/><path d="M126.29 19.0009H124.863V20.4294H126.29V19.0009Z" fill="currentColor"/><path d="M120.581 19.0009H119.153V10.4303H120.581V9.00189H124.863V7.57346H119.153V9.00189H117.726V10.4303H116.299V19.0009H117.726V20.4294H119.153V21.8578H124.863V20.4294H120.581V19.0009Z" fill="currentColor"/><path d="M126.29 9.00189H124.863V10.4303H126.29V9.00189Z" fill="currentColor"/><path d="M59.9575 20.1601V11.8496C59.9575 10.4486 59.6246 9.35785 58.9565 8.57974C58.2907 7.80163 57.3581 7.41144 56.1587 7.41144C55.5796 7.41144 54.8704 7.57573 54.029 7.90432C53.1876 8.2329 52.198 8.73491 51.0579 9.41262C50.7205 8.75545 50.2736 8.258 49.7172 7.91801C49.1608 7.58029 48.5224 7.41144 47.7973 7.41144C47.1976 7.41144 46.5135 7.55748 45.7474 7.84727C44.979 8.13707 44.0783 8.58659 43.0454 9.19584V7.57117H41.9144L38.4645 8.62994V9.55866H40.5805V20.1601L40.0743 20.6393L38.4645 20.7853V21.8578H44.9721V20.7853L43.5516 20.6393L43.0454 20.1601V10.3573C43.7021 10.0287 44.3086 9.78456 44.865 9.62483C45.4213 9.4651 45.9389 9.38524 46.4223 9.38524C47.3116 9.38524 47.9706 9.63396 48.4015 10.1314C48.8302 10.6288 49.0468 11.4001 49.0468 12.4452V20.1601L48.5383 20.6393L47.1041 20.7853V21.8578H53.4385V20.7853L52.0339 20.6393L51.5117 20.1601V10.3573C52.1775 10.0287 52.7909 9.78456 53.345 9.62483C53.9013 9.4651 54.4053 9.38524 54.859 9.38524C55.7665 9.38524 56.4392 9.63168 56.8724 10.1246C57.3079 10.6174 57.5246 11.391 57.5246 12.4452V20.1601L56.9887 20.6393L55.5978 20.7853V21.8578H62.0758V20.7853L60.4956 20.6393L59.9598 20.1601H59.9575Z" fill="currentColor"/><path d="M73.5565 10.4303H72.1292V11.8588H73.5565V10.4303Z" fill="currentColor"/><path d="M70.7017 7.57346H69.2743V9.00189H66.4196V10.4303H67.8469V20.4294H66.4196V21.8578H72.1291V20.4294H70.7017V13.2872H72.1291V11.8588H70.7017V7.57346Z" fill="currentColor"/><path d="M74.9839 9.00189H73.5565V10.4303H74.9839V9.00189Z" fill="currentColor"/><path d="M83.5483 10.4303H82.1209V11.8588H83.5483V10.4303Z" fill="currentColor"/><path d="M90.6876 9.00189H89.2579V7.57346H84.9757V9.00189H87.8305V20.4294H86.4031V21.8578H92.1127V20.4294H90.6876V9.00189Z" fill="currentColor"/><path d="M80.6935 9.00189H79.2661V7.57346H74.9839V9.00189H77.8387V20.4294H76.4113V21.8578H82.1209V20.4294H80.6935V13.2872H82.1209V11.8588H80.6935V9.00189Z" fill="currentColor"/><path d="M84.9757 9.00189H83.5483V10.4303H84.9757V9.00189Z" fill="currentColor"/><path d="M9.94389 8.67332L11.5514 8.78969L11.784 9.26888L8.07414 18.5081L4.50793 9.26888L4.87048 8.78969L6.43697 8.67332V7.57118H0V8.67332L1.81275 8.84674L6.79952 21.7415C6.45065 22.7181 6.07214 23.5875 5.6617 24.3519C5.25127 25.1163 4.82943 25.7301 4.39392 26.1933L1.53913 25.0615C1.28831 25.3034 1.09677 25.559 0.966799 25.8305C0.836828 26.1021 0.770703 26.3805 0.770703 26.6725C0.770703 27.1654 0.959958 27.5647 1.33619 27.8682C1.71242 28.174 2.2095 28.3246 2.82971 28.3246C3.75775 28.3246 4.59686 27.9298 5.3516 27.1426C6.10406 26.3531 6.84512 25.0844 7.57022 23.3342L13.5124 8.9015L15.2362 8.66875V7.56662H9.94617V8.66875L9.94389 8.67332Z" fill="currentColor"/><path d="M26.27 16.1441H24.8426V11.8588H23.4152V9.00189H24.8426V7.57346H19.1331V9.00189H20.5605V11.8588H21.9878V16.1441H23.4152V19.0009H24.8426V24.7147H26.27V21.8578H27.6974V19.0009H26.27V16.1441Z" fill="currentColor"/><path d="M23.4152 26.1431H21.9878H20.5604V29H23.4152V27.5716H24.8426V24.7147H23.4152V26.1431Z" fill="currentColor"/><path d="M29.1248 9.00189H30.5522V11.8588H31.9796V9.00189H33.407V7.57346H29.1248V9.00189Z" fill="currentColor"/><path d="M30.5522 11.8588H29.1248V16.1441H30.5522V11.8588Z" fill="currentColor"/><path d="M29.1248 16.1441H27.6974V19.0009H29.1248V16.1441Z" fill="currentColor"/></g><defs><clipPath id="clip0_0_96"><rect width="132" height="29" fill="white"/></clipPath></defs></svg></a>
+  <button class="lg" id="lg"><span data-l="zh">简体</span><span data-l="tw">繁體</span><span data-l="ja">日本語</span>&nbsp; ∨</button>
 </header>
 
 <style>
+.hero{position:relative}
 .hero img{aspect-ratio:4/5}
-.hero .w{padding-block:64px 112px;display:grid;gap:24px;justify-items:center;text-align:center}
-.hero h1{font-size:clamp(22px,3vw,30px)}
-.hero .sub{color:var(--mute);max-width:28em}
-.hero .en{font-size:17px;color:var(--mute)}
+.hero .tag{position:absolute;left:24px;top:32px;color:#fff;font:300 24px/1.15 "Cormorant Garamond",serif;letter-spacing:.02em}
+.intro{text-align:center;padding:40px 32px 64px;display:grid;gap:16px}
+.intro h1{font-size:20px}
 </style>
 <section class="hero" id="top">
   <img class="ph" src="hero-m.jpg" width="1080" height="1350" alt="yymmdd Perfume Hand Cream" fetchpriority="high">
-  <div class="w">
-    <p class="en">All Your Moments Become Memories.</p>
-    <h1 data-l="zh">每一段记忆，都有一个日期。</h1><h1 data-l="tw">每一段記憶，都有一個日期。</h1>
-    <h1 data-l="ja">すべての記憶には、ひとつの日付がある。</h1>
-    <p class="sub" data-l="zh">生日、初次相遇、告别的那天。那些写成数字的日子，与香气一起留下。</p><p class="sub" data-l="tw">生日、初次相遇、告別的那天。那些寫成數字的日子，與香氣一起留下。</p>
-    <p class="sub" data-l="ja">誕生日、はじめて出会った日、さよならの日。数字で記されたあの日を、香りとともに。</p>
-  </div>
+  <p class="tag">All Your Moments<br>Become Memories.</p>
+</section>
+<section class="intro">
+  <h1 class="serif"><span data-l="zh">每一段记忆，都有一个日期。</span><span data-l="tw">每一段記憶，都有一個日期。</span><span data-l="ja">すべての記憶には、<br>ひとつの日付がある。</span></h1>
+  <p class="mute"><span data-l="zh">生日、初次相遇、告别的那天。<br>那些写成数字的日子，与香气一起留下。</span><span data-l="tw">生日、初次相遇、告別的那天。<br>那些寫成數字的日子，與香氣一起留下。</span><span data-l="ja">誕生日、はじめて出会った日、さよならの日。<br>数字で記されたあの日を、香りとともに。</span></p>
 </section>
 
 <style>
-.story .w{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;align-items:center;padding-block:0 112px}
-.story img{aspect-ratio:438/565}
-.story h2,.hands h2,.scents h2,.prod h2{font-size:22px}
-.story h2{margin-bottom:40px}
-.story p+p{margin-top:24px}
+.story{padding-bottom:72px}
+.story .tx{padding:32px 24px 0;display:grid;gap:20px}
+.story h2{font-size:20px}
+.story p{line-height:1.9}
 </style>
 <section class="story" id="story">
-  <div class="w">
-    <img class="ph" src="hc-1.jpg" width="438" height="565" loading="lazy" alt="">
-    <div>
-      <h2 data-l="zh">每一天，终将成为记忆。</h2><h2 data-l="tw">每一天，終將成為記憶。</h2>
-      <h2 data-l="ja">すべての日は、記憶になる。</h2>
-      <p data-l="zh">YYMMDD 是一个记住日期的品牌。你的生日、初次相遇、最后的道别、新的开始——那些被写成数字的日子，会随着香气重新鲜活起来。</p><p data-l="tw">YYMMDD 是一個記住日期的品牌。你的生日、初次相遇、最後的道別、新的開始——那些被寫成數字的日子，會隨著香氣重新鮮活起來。</p>
-      <p data-l="ja">YYMMDDは、日付を記憶するブランドです。誕生日、はじめての出会い、最後のさよなら、新しいはじまり。数字で記されたあの日が、香りとともにふたたびよみがえります。</p>
-      <p data-l="zh">香气能唤回旧日的风景，也能唤醒被遗忘的心情。YYMMDD 将日期与香气相连，替你把记忆好好留存。</p><p data-l="tw">香氣能喚回舊日的風景，也能喚醒被遺忘的心情。YYMMDD 將日期與香氣相連，替你把記憶好好留存。</p>
-      <p data-l="ja">香りは、遠い日の景色を呼び戻し、忘れていた気持ちを目覚めさせます。YYMMDDは日付と香りを結び、あなたの記憶をそっと留めておきます。</p>
-    </div>
+  <img class="ph" src="hc-1.jpg" width="438" height="565" alt="" loading="lazy">
+  <div class="tx">
+    <p class="lab">BRAND STORY</p>
+    <h2 class="serif"><span data-l="zh">每一天，终将成为记忆。</span><span data-l="tw">每一天，終將成為記憶。</span><span data-l="ja">すべての日は、記憶になる。</span></h2>
+    <p><span data-l="zh">YYMMDD 是一个记住日期的品牌。<br>你的生日、初次相遇、最后的道别、新的开始——<br>那些被写成数字的日子，会随着香气重新鲜活起来。</span><span data-l="tw">YYMMDD 是一個記住日期的品牌。<br>你的生日、初次相遇、最後的道別、新的開始——<br>那些被寫成數字的日子，會隨著香氣重新鮮活起來。</span><span data-l="ja">YYMMDDは、日付を記憶するブランドです。<br>誕生日、はじめての出会い、最後のさよなら、<br>新しいはじまり。<br>数字で記されたあの日が、<br>香りとともにふたたびよみがえります。</span></p>
+    <p><span data-l="zh">香气能唤回旧日的风景，也能唤醒被遗忘的心情。<br>YYMMDD 将日期与香气相连，替你把记忆好好留存。</span><span data-l="tw">香氣能喚回舊日的風景，也能喚醒被遺忘的心情。<br>YYMMDD 將日期與香氣相連，替你把記憶好好留存。</span><span data-l="ja">香りは、遠い日の景色を呼び戻し、<br>忘れていた気持ちを目覚めさせます。<br>YYMMDDは日付と香りを結び、<br>あなたの記憶をそっと留めておきます。</span></p>
   </div>
 </section>
 
 <style>
-.hands{border-top:1px solid var(--line)}
-.hands .w{padding-block:112px;max-width:760px;text-align:center}
-.hands h2 span{display:block;color:var(--mute)}
-.hands .body{margin-top:40px;color:var(--mute)}
-.hands ul{list-style:none;margin:64px 0 0;padding:0;border-top:1px solid var(--line);text-align:start}
-.hands li{display:grid;grid-template-columns:5em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
-.hands li b{font-weight:400;font-size:17px;line-height:1.7}
+.hands{border-top:1px solid var(--ink);padding:72px 24px;text-align:center;display:grid;gap:20px}
+.hands .s1{font-size:16px;color:var(--mute)}
+.hands .s2{font-size:20px}
+.facts{margin-top:24px;text-align:start}
+.facts div{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--ink);line-height:1.7}
+.facts div:last-child{border-bottom:1px solid var(--ink)}
+.fk{font-size:15px;letter-spacing:.06em;line-height:1.3}
 </style>
 <section class="hands" id="hands">
-  <div class="w">
-    <h2 data-l="zh"><span>纪念品，会被收进抽屉。</span>而它，每天都会触到你的手。</h2><h2 data-l="tw"><span>紀念品，會被收進抽屜。</span>而它，每天都會觸到你的手。</h2>
-    <h2 data-l="ja"><span>記念品は、引き出しにしまわれる。</span>これは、毎日、手にふれる。</h2>
-    <p class="body" data-l="zh">相框、信件，终究会被放在某个角落。双手却不同，一天要用上几十次。每一次，都在不经意间，再次触碰那一天。</p><p class="body" data-l="tw">相框、信件，終究會被放在某個角落。雙手卻不同，一天要用上幾十次。每一次，都在不經意間，再次觸碰那一天。</p>
-    <p class="body" data-l="ja">写真立ても手紙も、いつかはどこかにしまわれます。けれど手は、一日に何十回も使うもの。そのたびに、何気なくあの日にふれることになります。</p>
-    <ul>
-      <li><b class="en">366</b><span data-l="zh">一年中的每一个日期，包括 2 月 29 日。</span><span data-l="tw">一年中的每一個日期，包括 2 月 29 日。</span><span data-l="ja">一年のすべての日付。2月29日も。</span></li>
-      <li><b class="en">Chapter</b><span data-l="zh">四种香气，选择那一天的空气。</span><span data-l="tw">四種香氣，選擇那一天的空氣。</span><span data-l="ja">4つの香りから、あの日の空気を選ぶ。</span></li>
-      <li><b class="en">Label</b><span data-l="zh">在门店，店员会为你现场贴上所选日期的标签。</span><span data-l="tw">在門市，店員會為你現場貼上所選日期的標籤。</span><span data-l="ja">ストアでは、選んだ日付のラベルをその場でお貼りします。</span></li>
-    </ul>
+  <p class="serif s1"><span data-l="zh">纪念品，会被收进抽屉。</span><span data-l="tw">紀念品，會被收進抽屜。</span><span data-l="ja">記念品は、引き出しにしまわれる。</span></p>
+  <h2 class="serif s2"><span data-l="zh">而它，每天都会触到你的手。</span><span data-l="tw">而它，每天都會觸到你的手。</span><span data-l="ja">これは、毎日、手にふれる。</span></h2>
+  <p class="mute"><span data-l="zh">相框、信件，终究会被放在某个角落。<br>双手却不同，一天要用上几十次。<br>每一次，都在不经意间，再次触碰那一天。</span><span data-l="tw">相框、信件，終究會被放在某個角落。<br>雙手卻不同，一天要用上幾十次。<br>每一次，都在不經意間，再次觸碰那一天。</span><span data-l="ja">写真立ても手紙も、いつかはどこかにしまわれます。<br>けれど手は、一日に何十回も使うもの。<br>そのたびに、何気なくあの日にふれることになります。</span></p>
+  <div class="facts">
+    <div><span class="fk">366</span><span><span data-l="zh">一年中的每一个日期，包括 2 月 29 日。</span><span data-l="tw">一年中的每一個日期，包括 2 月 29 日。</span><span data-l="ja">一年のすべての日付。2月29日も。</span></span></div>
+    <div><span class="fk">CHAPTER</span><span><span data-l="zh">四种香气，选择那一天的空气。</span><span data-l="tw">四種香氣，選擇那一天的空氣。</span><span data-l="ja">4つの香りから、あの日の空気を選ぶ。</span></span></div>
+    <div><span class="fk">LABEL</span><span><span data-l="zh">在门店，店员会为你<br>现场贴上所选日期的标签。</span><span data-l="tw">在門市，店員會為你<br>現場貼上所選日期的標籤。</span><span data-l="ja">ストアでは、選んだ日付のラベルを<br>その場でお貼りします。</span></span></div>
   </div>
 </section>
 
 <style>
-.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
-.gal img{aspect-ratio:438/565}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.two img{aspect-ratio:438/565}
 </style>
 <section class="gal" aria-label="Gallery">
-  <img class="ph" src="hc-7.jpg" width="438" height="565" loading="lazy" alt="Perfume Hand Cream">
-  <img class="ph" src="hc-3.jpg" width="438" height="565" loading="lazy" alt="Perfume Hand Cream, Chapter 2">
-  <img class="ph" src="hc-6.jpg" width="438" height="565" loading="lazy" alt="Perfume Hand Cream tin">
-  <img class="ph" src="hc-8.jpg" width="438" height="565" loading="lazy" alt="yymmdd shopping bag">
+  <img class="ph" src="hc-7.jpg" width="438" height="565" alt="Perfume Hand Cream" loading="lazy">
+  <p class="cap">Perfume Hand Cream</p>
+  <div class="two"><img class="ph" src="hc-3.jpg" width="438" height="565" alt="Perfume Hand Cream, Chapter 2" loading="lazy"><img class="ph" src="hc-6.jpg" width="438" height="565" alt="Perfume Hand Cream tin" loading="lazy"></div>
+  <p class="cap">Perfume Hand Cream · Chapter 2</p>
+  <img class="ph" src="hc-8.jpg" width="438" height="565" alt="yymmdd shopping bag" loading="lazy">
+  <p class="cap" style="padding-bottom:64px">yymmdd</p>
 </section>
 
 <style>
-.scents{border-top:1px solid var(--line)}
-.scents .w{padding-block:112px}
-.scents .lead{margin-top:16px;color:var(--mute)}
-.ch{margin-top:64px;border-top:1px solid var(--ink)}
-.ch article{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;padding:40px 0;border-bottom:1px solid var(--line)}
-.ch .t b{display:block;font-weight:400;font-size:30px;line-height:1.2}
-.ch .t span{font-size:13px;color:var(--mute)}
-.ch h3{font-size:17px;margin-bottom:8px}
-.ch .d{color:var(--mute)}
-.ch dl{margin:0;display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:8px 16px;align-content:start}
-.ch dt{color:var(--mute);font-size:13px;line-height:2.2}
-.ch dd{margin:0}
+.scents{border-top:1px solid var(--ink);padding:72px 24px;display:grid;gap:16px}
+.scents h2{font-size:20px}
+.chs{padding-top:24px}
+.ch{border-top:1px solid var(--ink);padding:24px 0 28px;display:grid;gap:10px}
+.ch:last-child{border-bottom:1px solid var(--ink)}
+.ct{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.bd{font:600 26px/1.2 "Bodoni Moda",serif;letter-spacing:.01em}
+.fam{font:500 11px Inter,sans-serif;letter-spacing:.16em}
+.ch h4{font:700 15px/1.5 var(--serif)}
+.ch .d{color:var(--mute);line-height:1.8}
+.ch dl{display:grid;grid-template-columns:40px minmax(0,1fr);gap:6px 16px;padding-top:6px;line-height:1.7}
+.ch dt{font-size:10px;color:var(--mute);line-height:2}
 </style>
 <section class="scents" id="scents">
-  <div class="w">
-    <h2 data-l="zh">同一个日期，香气也各不相同。</h2><h2 data-l="tw">同一個日期，香氣也各不相同。</h2>
-    <h2 data-l="ja">同じ日付でも、香りはそれぞれ。</h2>
-    <p class="lead" data-l="zh">那一天是什么样的空气，你最清楚。</p><p class="lead" data-l="tw">那一天是什麼樣的空氣，你最清楚。</p>
-    <p class="lead" data-l="ja">あの日がどんな空気だったかは、あなたがいちばん知っています。</p>
-    <div class="ch" id="ch"></div>
+  <p class="lab">SCENTS</p>
+  <h2 class="serif"><span data-l="zh">同一个日期，香气也各不相同。</span><span data-l="tw">同一個日期，香氣也各不相同。</span><span data-l="ja">同じ日付でも、香りはそれぞれ。</span></h2>
+  <p class="mute"><span data-l="zh">那一天是什么样的空气，你最清楚。</span><span data-l="tw">那一天是什麼樣的空氣，你最清楚。</span><span data-l="ja">あの日がどんな空気だったかは、<br>あなたがいちばん知っています。</span></p>
+  <div class="chs">
+    <article class="ch">
+      <div class="ct"><h3 class="bd">Chapter 01</h3><span class="fam">CITRUS</span></div>
+      <h4><span data-l="zh">明亮清透的柑橘</span><span data-l="tw">明亮清透的柑橘</span><span data-l="ja">明るく澄んだシトラス</span></h4>
+      <p class="d"><span data-l="zh">清新的绿叶调与酸甜橙香，<br>交织明媚的木兰与玫瑰，<br>最后以柔和的木质香收尾。</span><span data-l="tw">清新的綠葉調與酸甜橙香，<br>交織明媚的木蘭與玫瑰，<br>最後以柔和的木質香收尾。</span><span data-l="ja">みずみずしいグリーンと爽やかなオレンジに、<br>華やかなマグノリアとローズが重なり、<br>やわらかなウッディへと落ち着きます。</span></p>
+      <dl>
+        <dt><span data-l="zh">前调</span><span data-l="tw">前調</span><span data-l="ja">トップ</span></dt><dd><span data-l="zh">橙</span><span data-l="tw">橙</span><span data-l="ja">オレンジ</span></dd>
+        <dt><span data-l="zh">中调</span><span data-l="tw">中調</span><span data-l="ja">ミドル</span></dt><dd><span data-l="zh">木兰、玫瑰、绿叶调、薄荷</span><span data-l="tw">木蘭、玫瑰、綠葉調、薄荷</span><span data-l="ja">マグノリア・ローズ・グリーンノート・<br>ペパーミント</span></dd>
+        <dt><span data-l="zh">后调</span><span data-l="tw">後調</span><span data-l="ja">ベース</span></dt><dd><span data-l="zh">琥珀、麝香、雪松、香根草、广藿香</span><span data-l="tw">琥珀、麝香、雪松、香根草、廣藿香</span><span data-l="ja">アンバー・ムスク・シダーウッド・<br>ベチバー・パチュリ</span></dd>
+      </dl>
+    </article>
+    <article class="ch">
+      <div class="ct"><h3 class="bd">Chapter 02</h3><span class="fam">WOODY</span></div>
+      <h4><span data-l="zh">温暖深邃的木质</span><span data-l="tw">溫暖深邃的木質</span><span data-l="ja">あたたかく深いウッド</span></h4>
+      <p class="d"><span data-l="zh">柠檬与佛手柑的清爽之上，<br>松木、橙花与玫瑰优雅掠过，<br>香草的余韵深深留存。</span><span data-l="tw">檸檬與佛手柑的清爽之上，<br>松木、橙花與玫瑰優雅掠過，<br>香草的餘韻深深留存。</span><span data-l="ja">レモンとベルガモットの清涼感に、<br>パイン、ネロリ、ローズが優雅にかすめ、<br>バニラの余韻が深く残ります。</span></p>
+      <dl>
+        <dt><span data-l="zh">前调</span><span data-l="tw">前調</span><span data-l="ja">トップ</span></dt><dd><span data-l="zh">柠檬、佛手柑</span><span data-l="tw">檸檬、佛手柑</span><span data-l="ja">レモン・ベルガモット</span></dd>
+        <dt><span data-l="zh">中调</span><span data-l="tw">中調</span><span data-l="ja">ミドル</span></dt><dd><span data-l="zh">松木、橙花、玫瑰</span><span data-l="tw">松木、橙花、玫瑰</span><span data-l="ja">パイン・ネロリ・ローズ</span></dd>
+        <dt><span data-l="zh">后调</span><span data-l="tw">後調</span><span data-l="ja">ベース</span></dt><dd><span data-l="zh">麝香、琥珀、檀香、香草</span><span data-l="tw">麝香、琥珀、檀香、香草</span><span data-l="ja">ムスク・アンバー・サンダルウッド・バニラ</span></dd>
+      </dl>
+    </article>
+    <article class="ch">
+      <div class="ct"><h3 class="bd">Chapter 03</h3><span class="fam">MUSK</span></div>
+      <h4><span data-l="zh">柔软温暖的麝香</span><span data-l="tw">柔軟溫暖的麝香</span><span data-l="ja">やわらかく包みこむムスク</span></h4>
+      <p class="d"><span data-l="zh">橙的清新之中，<br>茉莉、铃兰与松木温润叠加，<br>麝香与琥珀轻柔包裹。</span><span data-l="tw">橙的清新之中，<br>茉莉、鈴蘭與松木溫潤疊加，<br>麝香與琥珀輕柔包裹。</span><span data-l="ja">オレンジの軽やかさに、<br>ジャスミン、ミュゲ、パインがしっとりと重なり、<br>ムスクとアンバーがやさしく包みこみます。</span></p>
+      <dl>
+        <dt><span data-l="zh">前调</span><span data-l="tw">前調</span><span data-l="ja">トップ</span></dt><dd><span data-l="zh">橙</span><span data-l="tw">橙</span><span data-l="ja">オレンジ</span></dd>
+        <dt><span data-l="zh">中调</span><span data-l="tw">中調</span><span data-l="ja">ミドル</span></dt><dd><span data-l="zh">茉莉、铃兰、松木、茶树、绿叶调</span><span data-l="tw">茉莉、鈴蘭、松木、茶樹、綠葉調</span><span data-l="ja">ジャスミン・ミュゲ・パイン・<br>ティーツリー・グリーンノート</span></dd>
+        <dt><span data-l="zh">后调</span><span data-l="tw">後調</span><span data-l="ja">ベース</span></dt><dd><span data-l="zh">麝香、广藿香、琥珀</span><span data-l="tw">麝香、廣藿香、琥珀</span><span data-l="ja">ムスク・パチュリ・アンバー</span></dd>
+      </dl>
+    </article>
+    <article class="ch">
+      <div class="ct"><h3 class="bd">Chapter 04</h3><span class="fam">FLORAL</span></div>
+      <h4><span data-l="zh">淡雅优美的花香</span><span data-l="tw">淡雅優美的花香</span><span data-l="ja">ほのかで優雅なフローラル</span></h4>
+      <p class="d"><span data-l="zh">覆盆子与蜜桃的甜美之上，<br>玫瑰与紫罗兰粉感晕开，<br>麝香与檀香温暖收尾。</span><span data-l="tw">覆盆子與蜜桃的甜美之上，<br>玫瑰與紫羅蘭粉感暈開，<br>麝香與檀香溫暖收尾。</span><span data-l="ja">ラズベリーとピーチの甘さに、<br>ローズとバイオレットがパウダリーに広がり、<br>ムスクとサンダルウッドがあたたかく締めくくります。</span></p>
+      <dl>
+        <dt><span data-l="zh">前调</span><span data-l="tw">前調</span><span data-l="ja">トップ</span></dt><dd><span data-l="zh">覆盆子、蜜桃、苹果、橙</span><span data-l="tw">覆盆子、蜜桃、蘋果、橙</span><span data-l="ja">ラズベリー・ピーチ・アップル・オレンジ</span></dd>
+        <dt><span data-l="zh">中调</span><span data-l="tw">中調</span><span data-l="ja">ミドル</span></dt><dd><span data-l="zh">玫瑰、铃兰、绿叶调、紫罗兰</span><span data-l="tw">玫瑰、鈴蘭、綠葉調、紫羅蘭</span><span data-l="ja">ローズ・ミュゲ・グリーンノート・バイオレット</span></dd>
+        <dt><span data-l="zh">后调</span><span data-l="tw">後調</span><span data-l="ja">ベース</span></dt><dd><span data-l="zh">麝香、香根草、愈创木、檀香、广藿香、香草</span><span data-l="tw">麝香、香根草、愈創木、檀香、廣藿香、香草</span><span data-l="ja">ムスク・ベチバー・ガイアックウッド・<br>サンダルウッド・パチュリ・バニラ</span></dd>
+      </dl>
+    </article>
   </div>
 </section>
 
-<style>
-.band img{aspect-ratio:4/5}
-</style>
-<section class="band" aria-label="Room & Linen Spray">
-  <img class="ph" src="spray-scene-m.jpg" width="1080" height="1350" loading="lazy" alt="Room & Linen Spray">
+<section aria-label="Room &amp; Linen Spray">
+  <img class="ph" src="spray-scene-m.jpg" width="1080" height="1350" alt="Room &amp; Linen Spray" loading="lazy">
+  <p class="cap" style="padding-bottom:72px">Room &amp; Linen Spray</p>
 </section>
 
 <style>
-.prod .w{padding-block:112px}
-.pl{margin-top:64px;display:grid;grid-template-columns:minmax(0,1fr);gap:64px}
-.pl img{aspect-ratio:4/5}
-.pl .wb{background:#fff;object-fit:contain}
-.pl b{display:block;margin-top:24px;font-weight:400;font-size:17px}
-.pl .s{font-size:13px;color:var(--mute);margin-top:4px}
-.pl p{margin-top:16px;color:var(--mute)}
+.prods{border-top:1px solid var(--ink);padding-bottom:40px}
+.pf{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;font:400 12px Inter,sans-serif;letter-spacing:.02em}
+.pf .serif{font-size:14px}
+.pd{padding-bottom:56px}
+.pd img{aspect-ratio:4/5}
+.pd img.wb{background:#fff}
+.pb{padding:28px 24px 0;display:grid;gap:10px;text-align:center}
+.pn{font-size:24px;font-weight:300;line-height:1.2}
+.pl{font:300 13px var(--serif);color:var(--mute)}
+.meta{text-align:start;font-size:17px;padding:20px 0 10px;border-bottom:1px solid var(--ink);line-height:1.2}
+.pdsc{text-align:start;line-height:1.8}
+.btn{display:block;border:1px solid var(--ink);padding:12px 16px;text-decoration:none;font:400 12px Inter,sans-serif;letter-spacing:.02em;margin-top:6px}
+.btn:active{background:var(--ink);color:#fff}
 </style>
-<section class="prod" id="products">
-  <div class="w">
-    <h2 data-l="zh">产品</h2><h2 data-l="tw">產品</h2>
-    <h2 data-l="ja">プロダクト</h2>
-    <div class="pl">
-      <div>
-        <img class="ph" src="hc-4.jpg" width="438" height="565" loading="lazy" alt="Perfume Hand Cream">
-        <b data-l="zh">香氛护手霜</b><b data-l="tw">香氛護手霜</b><b data-l="ja">パフューム ハンドクリーム</b>
-        <p class="s en">Perfume Hand Cream · 50 g</p>
-        <p data-l="zh">366 个日期，四种香气。留住日期的护手霜。</p><p data-l="tw">366 個日期，四種香氣。留住日期的護手霜。</p>
-        <p data-l="ja">366の日付と、4つの香り。日付を残すハンドクリーム。</p>
+<section class="prods" id="products">
+  <div class="pf"><span>Products&nbsp; +</span><span class="serif"><span data-l="zh">产品</span><span data-l="tw">產品</span><span data-l="ja">プロダクト</span></span></div>
+  
+    <article class="pd">
+      <img class="ph" src="hc-4.jpg" width="438" height="565" alt="Perfume Hand Cream" loading="lazy">
+      <div class="pb">
+        <h3 class="pn">Perfume Hand Cream</h3>
+        <p class="pl"><span data-l="zh">香氛护手霜</span><span data-l="tw">香氛護手霜</span><span data-l="ja">パフューム ハンドクリーム</span></p>
+        <p class="meta">50 g</p>
+        <p class="pdsc"><span data-l="zh">366 个日期，四种香气。留住日期的护手霜。</span><span data-l="tw">366 個日期，四種香氣。留住日期的護手霜。</span><span data-l="ja">366の日付と、4つの香り。日付を残すハンドクリーム。</span></p>
+        <a class="btn" href="https://yymmdd.co.kr/">yymmdd.co.kr</a>
       </div>
-      <div>
-        <img class="ph wb" src="spray.jpg" width="800" height="800" loading="lazy" alt="Room & Linen Spray">
-        <b data-l="zh">室内与织物香氛喷雾</b><b data-l="tw">室內與織物香氛噴霧</b><b data-l="ja">ルーム＆リネン スプレー</b>
-        <p class="s en">Room &amp; Linen Spray · 80 ml · Chapter 01</p>
-        <p data-l="zh">这一次，不留在指尖，而是留在空间里。</p><p data-l="tw">這一次，不留在指尖，而是留在空間裡。</p>
-        <p data-l="ja">今度は指先ではなく、空間に残す。</p>
+    </article>
+    <article class="pd">
+      <img class="ph wb" src="spray.jpg" width="1080" height="1350" alt="Room &amp; Linen Spray" loading="lazy">
+      <div class="pb">
+        <h3 class="pn">Room &amp; Linen Spray</h3>
+        <p class="pl"><span data-l="zh">室内与织物香氛喷雾</span><span data-l="tw">室內與織物香氛噴霧</span><span data-l="ja">ルーム＆リネン スプレー</span></p>
+        <p class="meta">80 ml · Chapter 01</p>
+        <p class="pdsc"><span data-l="zh">这一次，不留在指尖，而是留在空间里。</span><span data-l="tw">這一次，不留在指尖，而是留在空間裡。</span><span data-l="ja">今度は指先ではなく、空間に残す。</span></p>
+        <a class="btn" href="https://yymmdd.co.kr/">yymmdd.co.kr</a>
       </div>
-      <div>
-        <img class="ph" src="gift.jpg" width="1080" height="1350" loading="lazy" alt="Gift">
-        <b data-l="zh">礼盒</b><b data-l="tw">禮盒</b><b data-l="ja">ギフトセット</b>
-        <p class="s en">Gift</p>
-        <p data-l="zh">护手霜与室内喷雾，装进同一个盒子。</p><p data-l="tw">護手霜與室內香氛噴霧，裝進同一個盒子。</p>
-        <p data-l="ja">ハンドクリームとルームスプレーを、ひとつの箱に。</p>
+    </article>
+    <article class="pd">
+      <img class="ph" src="gift.jpg" width="1080" height="1350" alt="Gift" loading="lazy">
+      <div class="pb">
+        <h3 class="pn">Gift</h3>
+        <p class="pl"><span data-l="zh">礼盒</span><span data-l="tw">禮盒</span><span data-l="ja">ギフトセット</span></p>
+        <p class="meta">Hand Cream · Room &amp; Linen Spray</p>
+        <p class="pdsc"><span data-l="zh">护手霜与室内喷雾，装进同一个盒子。</span><span data-l="tw">護手霜與室內香氛噴霧，裝進同一個盒子。</span><span data-l="ja">ハンドクリームとルームスプレーを、ひとつの箱に。</span></p>
+        <a class="btn" href="https://yymmdd.co.kr/">yymmdd.co.kr</a>
       </div>
-    </div>
-  </div>
+    </article>
 </section>
 
 <style>
-footer{background:#111;color:#eee}
-footer .w{padding-block:64px;display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-items:end}
-footer .mark .logo{height:22px}
-footer p{font-size:13px;color:#9b9b9b;line-height:2}
+.ft{border-top:1px solid var(--ink);padding:56px 24px 64px;display:grid;gap:32px}
+.ft .logo{height:23px;width:auto;display:block}
+.ft h3{font:400 16px/1.2 "Cormorant Garamond",serif;letter-spacing:.08em;margin-bottom:8px}
+.ft p{line-height:1.8}
+.ft a{text-decoration:none;display:inline-block;padding:2px 0}
 </style>
-<footer>
-  <div class="w">
-    <div>
-      <p class="mark" style="color:#eee"><svg class="logo" width="132" height="29" role="img" aria-label="yymmdd" viewBox="0 0 132 29" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g clip-path="url(#clip_f)">
-<path d="M110.115 20.1601V0H109L105.377 1.05878V1.98749H107.652V7.57117C107.178 7.46392 106.72 7.38178 106.275 7.32473C105.83 7.26768 105.411 7.23802 105.014 7.23802C102.743 7.23802 100.901 7.97049 99.4845 9.43544C98.0686 10.9004 97.3617 12.8126 97.3617 15.172C97.3617 17.2028 97.8998 18.8686 98.9783 20.1692C100.055 21.4699 101.425 22.1202 103.087 22.1202C103.89 22.1202 104.658 21.9765 105.393 21.6844C106.127 21.3946 106.881 20.9405 107.652 20.3221V21.8601H112.044V20.7876L110.623 20.6416L110.115 20.1624V20.1601ZM107.65 19.2177C107.089 19.5646 106.542 19.8247 106.006 19.9935C105.47 20.1624 104.941 20.2468 104.419 20.2468C103.067 20.2468 101.986 19.7448 101.179 18.7385C100.372 17.7322 99.968 16.3745 99.968 14.6632C99.968 12.8263 100.433 11.3476 101.366 10.225C102.298 9.10229 103.523 8.54324 105.039 8.54324C105.377 8.54324 105.762 8.58431 106.191 8.66646C106.619 8.7486 107.105 8.86726 107.648 9.02242V19.2177H107.65Z" fill="currentColor"/>
-<path d="M130.573 20.4294V0H129.145V1.42844H126.29V2.85687H127.718V10.4303H126.29V11.8588H127.718V17.5725H126.29V19.0009H127.718V21.8578H132V20.4294H130.573Z" fill="currentColor"/>
-<path d="M126.29 19.0009H124.863V20.4294H126.29V19.0009Z" fill="currentColor"/>
-<path d="M120.581 19.0009H119.153V10.4303H120.581V9.00189H124.863V7.57346H119.153V9.00189H117.726V10.4303H116.299V19.0009H117.726V20.4294H119.153V21.8578H124.863V20.4294H120.581V19.0009Z" fill="currentColor"/>
-<path d="M126.29 9.00189H124.863V10.4303H126.29V9.00189Z" fill="currentColor"/>
-<path d="M59.9575 20.1601V11.8496C59.9575 10.4486 59.6246 9.35785 58.9565 8.57974C58.2907 7.80163 57.3581 7.41144 56.1587 7.41144C55.5796 7.41144 54.8704 7.57573 54.029 7.90432C53.1876 8.2329 52.198 8.73491 51.0579 9.41262C50.7205 8.75545 50.2736 8.258 49.7172 7.91801C49.1608 7.58029 48.5224 7.41144 47.7973 7.41144C47.1976 7.41144 46.5135 7.55748 45.7474 7.84727C44.979 8.13707 44.0783 8.58659 43.0454 9.19584V7.57117H41.9144L38.4645 8.62994V9.55866H40.5805V20.1601L40.0743 20.6393L38.4645 20.7853V21.8578H44.9721V20.7853L43.5516 20.6393L43.0454 20.1601V10.3573C43.7021 10.0287 44.3086 9.78456 44.865 9.62483C45.4213 9.4651 45.9389 9.38524 46.4223 9.38524C47.3116 9.38524 47.9706 9.63396 48.4015 10.1314C48.8302 10.6288 49.0468 11.4001 49.0468 12.4452V20.1601L48.5383 20.6393L47.1041 20.7853V21.8578H53.4385V20.7853L52.0339 20.6393L51.5117 20.1601V10.3573C52.1775 10.0287 52.7909 9.78456 53.345 9.62483C53.9013 9.4651 54.4053 9.38524 54.859 9.38524C55.7665 9.38524 56.4392 9.63168 56.8724 10.1246C57.3079 10.6174 57.5246 11.391 57.5246 12.4452V20.1601L56.9887 20.6393L55.5978 20.7853V21.8578H62.0758V20.7853L60.4956 20.6393L59.9598 20.1601H59.9575Z" fill="currentColor"/>
-<path d="M73.5565 10.4303H72.1292V11.8588H73.5565V10.4303Z" fill="currentColor"/>
-<path d="M70.7017 7.57346H69.2743V9.00189H66.4196V10.4303H67.8469V20.4294H66.4196V21.8578H72.1291V20.4294H70.7017V13.2872H72.1291V11.8588H70.7017V7.57346Z" fill="currentColor"/>
-<path d="M74.9839 9.00189H73.5565V10.4303H74.9839V9.00189Z" fill="currentColor"/>
-<path d="M83.5483 10.4303H82.1209V11.8588H83.5483V10.4303Z" fill="currentColor"/>
-<path d="M90.6876 9.00189H89.2579V7.57346H84.9757V9.00189H87.8305V20.4294H86.4031V21.8578H92.1127V20.4294H90.6876V9.00189Z" fill="currentColor"/>
-<path d="M80.6935 9.00189H79.2661V7.57346H74.9839V9.00189H77.8387V20.4294H76.4113V21.8578H82.1209V20.4294H80.6935V13.2872H82.1209V11.8588H80.6935V9.00189Z" fill="currentColor"/>
-<path d="M84.9757 9.00189H83.5483V10.4303H84.9757V9.00189Z" fill="currentColor"/>
-<path d="M9.94389 8.67332L11.5514 8.78969L11.784 9.26888L8.07414 18.5081L4.50793 9.26888L4.87048 8.78969L6.43697 8.67332V7.57118H0V8.67332L1.81275 8.84674L6.79952 21.7415C6.45065 22.7181 6.07214 23.5875 5.6617 24.3519C5.25127 25.1163 4.82943 25.7301 4.39392 26.1933L1.53913 25.0615C1.28831 25.3034 1.09677 25.559 0.966799 25.8305C0.836828 26.1021 0.770703 26.3805 0.770703 26.6725C0.770703 27.1654 0.959958 27.5647 1.33619 27.8682C1.71242 28.174 2.2095 28.3246 2.82971 28.3246C3.75775 28.3246 4.59686 27.9298 5.3516 27.1426C6.10406 26.3531 6.84512 25.0844 7.57022 23.3342L13.5124 8.9015L15.2362 8.66875V7.56662H9.94617V8.66875L9.94389 8.67332Z" fill="currentColor"/>
-<path d="M26.27 16.1441H24.8426V11.8588H23.4152V9.00189H24.8426V7.57346H19.1331V9.00189H20.5605V11.8588H21.9878V16.1441H23.4152V19.0009H24.8426V24.7147H26.27V21.8578H27.6974V19.0009H26.27V16.1441Z" fill="currentColor"/>
-<path d="M23.4152 26.1431H21.9878H20.5604V29H23.4152V27.5716H24.8426V24.7147H23.4152V26.1431Z" fill="currentColor"/>
-<path d="M29.1248 9.00189H30.5522V11.8588H31.9796V9.00189H33.407V7.57346H29.1248V9.00189Z" fill="currentColor"/>
-<path d="M30.5522 11.8588H29.1248V16.1441H30.5522V11.8588Z" fill="currentColor"/>
-<path d="M29.1248 16.1441H27.6974V19.0009H29.1248V16.1441Z" fill="currentColor"/>
-</g>
-<defs>
-<clipPath id="clip_f">
-<rect width="132" height="29" fill="white"/>
-</clipPath>
-</defs>
-</svg></p>
-      <p data-l="zh">济州门店 · Jeju, Korea<br>线上商店仅支持韩国境内配送。</p><p data-l="tw">濟州門市 · Jeju, Korea<br>線上商店僅限韓國境內配送。</p>
-      <p data-l="ja">済州ストア · Jeju, Korea<br>オンラインストアの配送は韓国国内のみです。</p>
-    </div>
-    <p><a href="https://yymmdd.co.kr/">yymmdd.co.kr</a>　<a href="https://www.instagram.com/yymmdd.kr/">@yymmdd.kr</a></p>
-  </div>
+<footer class="ft" id="store">
+  <svg class="logo" role="img" aria-label="yymmdd" width="132" height="29" viewBox="0 0 132 29" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_0_96)"><path d="M110.115 20.1601V0H109L105.377 1.05878V1.98749H107.652V7.57117C107.178 7.46392 106.72 7.38178 106.275 7.32473C105.83 7.26768 105.411 7.23802 105.014 7.23802C102.743 7.23802 100.901 7.97049 99.4845 9.43544C98.0686 10.9004 97.3617 12.8126 97.3617 15.172C97.3617 17.2028 97.8998 18.8686 98.9783 20.1692C100.055 21.4699 101.425 22.1202 103.087 22.1202C103.89 22.1202 104.658 21.9765 105.393 21.6844C106.127 21.3946 106.881 20.9405 107.652 20.3221V21.8601H112.044V20.7876L110.623 20.6416L110.115 20.1624V20.1601ZM107.65 19.2177C107.089 19.5646 106.542 19.8247 106.006 19.9935C105.47 20.1624 104.941 20.2468 104.419 20.2468C103.067 20.2468 101.986 19.7448 101.179 18.7385C100.372 17.7322 99.968 16.3745 99.968 14.6632C99.968 12.8263 100.433 11.3476 101.366 10.225C102.298 9.10229 103.523 8.54324 105.039 8.54324C105.377 8.54324 105.762 8.58431 106.191 8.66646C106.619 8.7486 107.105 8.86726 107.648 9.02242V19.2177H107.65Z" fill="currentColor"/><path d="M130.573 20.4294V0H129.145V1.42844H126.29V2.85687H127.718V10.4303H126.29V11.8588H127.718V17.5725H126.29V19.0009H127.718V21.8578H132V20.4294H130.573Z" fill="currentColor"/><path d="M126.29 19.0009H124.863V20.4294H126.29V19.0009Z" fill="currentColor"/><path d="M120.581 19.0009H119.153V10.4303H120.581V9.00189H124.863V7.57346H119.153V9.00189H117.726V10.4303H116.299V19.0009H117.726V20.4294H119.153V21.8578H124.863V20.4294H120.581V19.0009Z" fill="currentColor"/><path d="M126.29 9.00189H124.863V10.4303H126.29V9.00189Z" fill="currentColor"/><path d="M59.9575 20.1601V11.8496C59.9575 10.4486 59.6246 9.35785 58.9565 8.57974C58.2907 7.80163 57.3581 7.41144 56.1587 7.41144C55.5796 7.41144 54.8704 7.57573 54.029 7.90432C53.1876 8.2329 52.198 8.73491 51.0579 9.41262C50.7205 8.75545 50.2736 8.258 49.7172 7.91801C49.1608 7.58029 48.5224 7.41144 47.7973 7.41144C47.1976 7.41144 46.5135 7.55748 45.7474 7.84727C44.979 8.13707 44.0783 8.58659 43.0454 9.19584V7.57117H41.9144L38.4645 8.62994V9.55866H40.5805V20.1601L40.0743 20.6393L38.4645 20.7853V21.8578H44.9721V20.7853L43.5516 20.6393L43.0454 20.1601V10.3573C43.7021 10.0287 44.3086 9.78456 44.865 9.62483C45.4213 9.4651 45.9389 9.38524 46.4223 9.38524C47.3116 9.38524 47.9706 9.63396 48.4015 10.1314C48.8302 10.6288 49.0468 11.4001 49.0468 12.4452V20.1601L48.5383 20.6393L47.1041 20.7853V21.8578H53.4385V20.7853L52.0339 20.6393L51.5117 20.1601V10.3573C52.1775 10.0287 52.7909 9.78456 53.345 9.62483C53.9013 9.4651 54.4053 9.38524 54.859 9.38524C55.7665 9.38524 56.4392 9.63168 56.8724 10.1246C57.3079 10.6174 57.5246 11.391 57.5246 12.4452V20.1601L56.9887 20.6393L55.5978 20.7853V21.8578H62.0758V20.7853L60.4956 20.6393L59.9598 20.1601H59.9575Z" fill="currentColor"/><path d="M73.5565 10.4303H72.1292V11.8588H73.5565V10.4303Z" fill="currentColor"/><path d="M70.7017 7.57346H69.2743V9.00189H66.4196V10.4303H67.8469V20.4294H66.4196V21.8578H72.1291V20.4294H70.7017V13.2872H72.1291V11.8588H70.7017V7.57346Z" fill="currentColor"/><path d="M74.9839 9.00189H73.5565V10.4303H74.9839V9.00189Z" fill="currentColor"/><path d="M83.5483 10.4303H82.1209V11.8588H83.5483V10.4303Z" fill="currentColor"/><path d="M90.6876 9.00189H89.2579V7.57346H84.9757V9.00189H87.8305V20.4294H86.4031V21.8578H92.1127V20.4294H90.6876V9.00189Z" fill="currentColor"/><path d="M80.6935 9.00189H79.2661V7.57346H74.9839V9.00189H77.8387V20.4294H76.4113V21.8578H82.1209V20.4294H80.6935V13.2872H82.1209V11.8588H80.6935V9.00189Z" fill="currentColor"/><path d="M84.9757 9.00189H83.5483V10.4303H84.9757V9.00189Z" fill="currentColor"/><path d="M9.94389 8.67332L11.5514 8.78969L11.784 9.26888L8.07414 18.5081L4.50793 9.26888L4.87048 8.78969L6.43697 8.67332V7.57118H0V8.67332L1.81275 8.84674L6.79952 21.7415C6.45065 22.7181 6.07214 23.5875 5.6617 24.3519C5.25127 25.1163 4.82943 25.7301 4.39392 26.1933L1.53913 25.0615C1.28831 25.3034 1.09677 25.559 0.966799 25.8305C0.836828 26.1021 0.770703 26.3805 0.770703 26.6725C0.770703 27.1654 0.959958 27.5647 1.33619 27.8682C1.71242 28.174 2.2095 28.3246 2.82971 28.3246C3.75775 28.3246 4.59686 27.9298 5.3516 27.1426C6.10406 26.3531 6.84512 25.0844 7.57022 23.3342L13.5124 8.9015L15.2362 8.66875V7.56662H9.94617V8.66875L9.94389 8.67332Z" fill="currentColor"/><path d="M26.27 16.1441H24.8426V11.8588H23.4152V9.00189H24.8426V7.57346H19.1331V9.00189H20.5605V11.8588H21.9878V16.1441H23.4152V19.0009H24.8426V24.7147H26.27V21.8578H27.6974V19.0009H26.27V16.1441Z" fill="currentColor"/><path d="M23.4152 26.1431H21.9878H20.5604V29H23.4152V27.5716H24.8426V24.7147H23.4152V26.1431Z" fill="currentColor"/><path d="M29.1248 9.00189H30.5522V11.8588H31.9796V9.00189H33.407V7.57346H29.1248V9.00189Z" fill="currentColor"/><path d="M30.5522 11.8588H29.1248V16.1441H30.5522V11.8588Z" fill="currentColor"/><path d="M29.1248 16.1441H27.6974V19.0009H29.1248V16.1441Z" fill="currentColor"/></g><defs><clipPath id="clip0_0_96"><rect width="132" height="29" fill="white"/></clipPath></defs></svg>
+  <div><h3>STORE</h3><p><span data-l="zh">济州门店 · Jeju, Korea</span><span data-l="tw">濟州門市 · Jeju, Korea</span><span data-l="ja">済州ストア · Jeju, Korea</span></p></div>
+  <div><h3>ONLINE</h3><p><span data-l="zh">线上商店仅支持韩国境内配送。</span><span data-l="tw">線上商店僅限韓國境內配送。</span><span data-l="ja">オンラインストアの配送は韓国国内のみです。</span></p></div>
+  <div><h3>CONTACT</h3><p><a href="https://yymmdd.co.kr/">yymmdd.co.kr</a><br><a href="https://www.instagram.com/yymmdd.kr/">@yymmdd.kr</a></p></div>
 </footer>
+
+<style>
+.menu{position:fixed;inset:0;z-index:20;background:#fff;display:none;overflow-y:auto}
+.menu.on{display:block}
+.menu .in{max-width:480px;margin:0 auto;padding-bottom:48px}
+.menu .mh{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:6px 12px}
+.menu .mh .logo{height:21px;width:auto;display:block}
+.nav{padding:40px 32px 0;display:grid}
+.nav a{font-size:30px;font-weight:300;letter-spacing:.04em;text-decoration:none;line-height:1.35}
+.lang{padding:48px 32px 0;display:grid;gap:10px;justify-items:start}
+.lang button{font-size:18px;line-height:1.5;color:var(--mute);min-height:32px}
+.lang button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
+.ext{padding:48px 32px 0;display:grid;gap:6px}
+.ext a{font-size:20px;font-weight:300;letter-spacing:.04em;text-decoration:none}
+body.lock{overflow:hidden}
+</style>
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="in">
+    <div class="mh">
+      <button class="ib" id="close" aria-label="Close" style="width:44px;height:44px;display:grid;place-items:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5 5l14 14M19 5L5 19" stroke="#111"/></svg></button>
+      <svg class="logo" role="img" aria-label="yymmdd" width="132" height="29" viewBox="0 0 132 29" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_0_96)"><path d="M110.115 20.1601V0H109L105.377 1.05878V1.98749H107.652V7.57117C107.178 7.46392 106.72 7.38178 106.275 7.32473C105.83 7.26768 105.411 7.23802 105.014 7.23802C102.743 7.23802 100.901 7.97049 99.4845 9.43544C98.0686 10.9004 97.3617 12.8126 97.3617 15.172C97.3617 17.2028 97.8998 18.8686 98.9783 20.1692C100.055 21.4699 101.425 22.1202 103.087 22.1202C103.89 22.1202 104.658 21.9765 105.393 21.6844C106.127 21.3946 106.881 20.9405 107.652 20.3221V21.8601H112.044V20.7876L110.623 20.6416L110.115 20.1624V20.1601ZM107.65 19.2177C107.089 19.5646 106.542 19.8247 106.006 19.9935C105.47 20.1624 104.941 20.2468 104.419 20.2468C103.067 20.2468 101.986 19.7448 101.179 18.7385C100.372 17.7322 99.968 16.3745 99.968 14.6632C99.968 12.8263 100.433 11.3476 101.366 10.225C102.298 9.10229 103.523 8.54324 105.039 8.54324C105.377 8.54324 105.762 8.58431 106.191 8.66646C106.619 8.7486 107.105 8.86726 107.648 9.02242V19.2177H107.65Z" fill="currentColor"/><path d="M130.573 20.4294V0H129.145V1.42844H126.29V2.85687H127.718V10.4303H126.29V11.8588H127.718V17.5725H126.29V19.0009H127.718V21.8578H132V20.4294H130.573Z" fill="currentColor"/><path d="M126.29 19.0009H124.863V20.4294H126.29V19.0009Z" fill="currentColor"/><path d="M120.581 19.0009H119.153V10.4303H120.581V9.00189H124.863V7.57346H119.153V9.00189H117.726V10.4303H116.299V19.0009H117.726V20.4294H119.153V21.8578H124.863V20.4294H120.581V19.0009Z" fill="currentColor"/><path d="M126.29 9.00189H124.863V10.4303H126.29V9.00189Z" fill="currentColor"/><path d="M59.9575 20.1601V11.8496C59.9575 10.4486 59.6246 9.35785 58.9565 8.57974C58.2907 7.80163 57.3581 7.41144 56.1587 7.41144C55.5796 7.41144 54.8704 7.57573 54.029 7.90432C53.1876 8.2329 52.198 8.73491 51.0579 9.41262C50.7205 8.75545 50.2736 8.258 49.7172 7.91801C49.1608 7.58029 48.5224 7.41144 47.7973 7.41144C47.1976 7.41144 46.5135 7.55748 45.7474 7.84727C44.979 8.13707 44.0783 8.58659 43.0454 9.19584V7.57117H41.9144L38.4645 8.62994V9.55866H40.5805V20.1601L40.0743 20.6393L38.4645 20.7853V21.8578H44.9721V20.7853L43.5516 20.6393L43.0454 20.1601V10.3573C43.7021 10.0287 44.3086 9.78456 44.865 9.62483C45.4213 9.4651 45.9389 9.38524 46.4223 9.38524C47.3116 9.38524 47.9706 9.63396 48.4015 10.1314C48.8302 10.6288 49.0468 11.4001 49.0468 12.4452V20.1601L48.5383 20.6393L47.1041 20.7853V21.8578H53.4385V20.7853L52.0339 20.6393L51.5117 20.1601V10.3573C52.1775 10.0287 52.7909 9.78456 53.345 9.62483C53.9013 9.4651 54.4053 9.38524 54.859 9.38524C55.7665 9.38524 56.4392 9.63168 56.8724 10.1246C57.3079 10.6174 57.5246 11.391 57.5246 12.4452V20.1601L56.9887 20.6393L55.5978 20.7853V21.8578H62.0758V20.7853L60.4956 20.6393L59.9598 20.1601H59.9575Z" fill="currentColor"/><path d="M73.5565 10.4303H72.1292V11.8588H73.5565V10.4303Z" fill="currentColor"/><path d="M70.7017 7.57346H69.2743V9.00189H66.4196V10.4303H67.8469V20.4294H66.4196V21.8578H72.1291V20.4294H70.7017V13.2872H72.1291V11.8588H70.7017V7.57346Z" fill="currentColor"/><path d="M74.9839 9.00189H73.5565V10.4303H74.9839V9.00189Z" fill="currentColor"/><path d="M83.5483 10.4303H82.1209V11.8588H83.5483V10.4303Z" fill="currentColor"/><path d="M90.6876 9.00189H89.2579V7.57346H84.9757V9.00189H87.8305V20.4294H86.4031V21.8578H92.1127V20.4294H90.6876V9.00189Z" fill="currentColor"/><path d="M80.6935 9.00189H79.2661V7.57346H74.9839V9.00189H77.8387V20.4294H76.4113V21.8578H82.1209V20.4294H80.6935V13.2872H82.1209V11.8588H80.6935V9.00189Z" fill="currentColor"/><path d="M84.9757 9.00189H83.5483V10.4303H84.9757V9.00189Z" fill="currentColor"/><path d="M9.94389 8.67332L11.5514 8.78969L11.784 9.26888L8.07414 18.5081L4.50793 9.26888L4.87048 8.78969L6.43697 8.67332V7.57118H0V8.67332L1.81275 8.84674L6.79952 21.7415C6.45065 22.7181 6.07214 23.5875 5.6617 24.3519C5.25127 25.1163 4.82943 25.7301 4.39392 26.1933L1.53913 25.0615C1.28831 25.3034 1.09677 25.559 0.966799 25.8305C0.836828 26.1021 0.770703 26.3805 0.770703 26.6725C0.770703 27.1654 0.959958 27.5647 1.33619 27.8682C1.71242 28.174 2.2095 28.3246 2.82971 28.3246C3.75775 28.3246 4.59686 27.9298 5.3516 27.1426C6.10406 26.3531 6.84512 25.0844 7.57022 23.3342L13.5124 8.9015L15.2362 8.66875V7.56662H9.94617V8.66875L9.94389 8.67332Z" fill="currentColor"/><path d="M26.27 16.1441H24.8426V11.8588H23.4152V9.00189H24.8426V7.57346H19.1331V9.00189H20.5605V11.8588H21.9878V16.1441H23.4152V19.0009H24.8426V24.7147H26.27V21.8578H27.6974V19.0009H26.27V16.1441Z" fill="currentColor"/><path d="M23.4152 26.1431H21.9878H20.5604V29H23.4152V27.5716H24.8426V24.7147H23.4152V26.1431Z" fill="currentColor"/><path d="M29.1248 9.00189H30.5522V11.8588H31.9796V9.00189H33.407V7.57346H29.1248V9.00189Z" fill="currentColor"/><path d="M30.5522 11.8588H29.1248V16.1441H30.5522V11.8588Z" fill="currentColor"/><path d="M29.1248 16.1441H27.6974V19.0009H29.1248V16.1441Z" fill="currentColor"/></g><defs><clipPath id="clip0_0_96"><rect width="132" height="29" fill="white"/></clipPath></defs></svg>
+      <span></span>
+    </div>
+    <nav class="nav">
+      <a href="#story" data-go="story">STORY</a>
+      <a href="#scents" data-go="scents">SCENTS</a>
+      <a href="#products" data-go="products">PRODUCTS</a>
+      <a href="#store" data-go="store">STORE</a>
+    </nav>
+    <div class="lang">
+      <p class="lab">LANGUAGE</p>
+      <button data-set="zh" lang="zh-CN" style="font-family:'Noto Serif SC',serif">简体中文</button>
+      <button data-set="tw" lang="zh-TW" style="font-family:'LXGW WenKai TC',serif">繁體中文</button>
+      <button data-set="ja" lang="ja" style="font-family:'Noto Serif JP',serif">日本語</button>
+    </div>
+    <div class="ext">
+      <a href="https://www.instagram.com/yymmdd.kr/">INSTAGRAM</a>
+      <a href="https://yymmdd.co.kr/">YYMMDD.CO.KR</a>
+    </div>
+  </div>
+</div>
 
 <script>
 {
-/* 이미지: yymmdd.co.kr(카페24) 원본을 img/ 폴더에 저장해 사용 */
-const C=[
- {n:'01',e:'Citrus',zh:['明亮清透的柑橘','清新的绿叶调与酸甜橙香，交织明媚的木兰与玫瑰，最后以柔和的木质香收尾。',['橙'],['木兰','玫瑰','绿叶调','薄荷'],['琥珀','麝香','雪松','香根草','广藿香']],tw:['明亮清透的柑橘','清新的綠葉調與酸甜橙香，交織明媚的木蘭與玫瑰，最後以柔和的木質香收尾。',['橙'],['木蘭','玫瑰','綠葉調','薄荷'],['琥珀','麝香','雪松','香根草','廣藿香']],ja:['明るく澄んだシトラス','みずみずしいグリーンと爽やかなオレンジに、華やかなマグノリアとローズが重なり、やわらかなウッディへと落ち着きます。',['オレンジ'],['マグノリア','ローズ','グリーンノート','ペパーミント'],['アンバー','ムスク','シダーウッド','ベチバー','パチュリ']]},
- {n:'02',e:'Woody',zh:['温暖深邃的木质','柠檬与佛手柑的清爽之上，松木、橙花与玫瑰优雅掠过，香草的余韵深深留存。',['柠檬','佛手柑'],['松木','橙花','玫瑰'],['麝香','琥珀','檀香','香草']],tw:['溫暖深邃的木質','檸檬與佛手柑的清爽之上，松木、橙花與玫瑰優雅掠過，香草的餘韻深深留存。',['檸檬','佛手柑'],['松木','橙花','玫瑰'],['麝香','琥珀','檀香','香草']],ja:['あたたかく深いウッド','レモンとベルガモットの清涼感に、パイン、ネロリ、ローズが優雅にかすめ、バニラの余韻が深く残ります。',['レモン','ベルガモット'],['パイン','ネロリ','ローズ'],['ムスク','アンバー','サンダルウッド','バニラ']]},
- {n:'03',e:'Musk',zh:['柔软温暖的麝香','橙的清新之中，茉莉、铃兰与松木温润叠加，麝香与琥珀轻柔包裹。',['橙'],['茉莉','铃兰','松木','茶树','绿叶调'],['麝香','广藿香','琥珀']],tw:['柔軟溫暖的麝香','橙的清新之中，茉莉、鈴蘭與松木溫潤疊加，麝香與琥珀輕柔包裹。',['橙'],['茉莉','鈴蘭','松木','茶樹','綠葉調'],['麝香','廣藿香','琥珀']],ja:['やわらかく包みこむムスク','オレンジの軽やかさに、ジャスミン、ミュゲ、パインがしっとりと重なり、ムスクとアンバーがやさしく包みこみます。',['オレンジ'],['ジャスミン','ミュゲ','パイン','ティーツリー','グリーンノート'],['ムスク','パチュリ','アンバー']]},
- {n:'04',e:'Floral',zh:['淡雅优美的花香','覆盆子与蜜桃的甜美之上，玫瑰与紫罗兰粉感晕开，麝香与檀香温暖收尾。',['覆盆子','蜜桃','苹果','橙'],['玫瑰','铃兰','绿叶调','紫罗兰'],['麝香','香根草','愈创木','檀香','广藿香','香草']],tw:['淡雅優美的花香','覆盆子與蜜桃的甜美之上，玫瑰與紫羅蘭粉感暈開，麝香與檀香溫暖收尾。',['覆盆子','蜜桃','蘋果','橙'],['玫瑰','鈴蘭','綠葉調','紫羅蘭'],['麝香','香根草','愈創木','檀香','廣藿香','香草']],ja:['ほのかで優雅なフローラル','ラズベリーとピーチの甘さに、ローズとバイオレットがパウダリーに広がり、ムスクとサンダルウッドがあたたかく締めくくります。',['ラズベリー','ピーチ','アップル','オレンジ'],['ローズ','ミュゲ','グリーンノート','バイオレット'],['ムスク','ベチバー','ガイアックウッド','サンダルウッド','パチュリ','バニラ']]}
-];
-const L={zh:['前调','中调','后调'],tw:['前調','中調','後調'],ja:['トップ','ミドル','ベース']};
-const card=(c,l)=>{const x=c[l];return `<article data-l="${l}"><div class="t en"><b>${c.e}</b><span>Chapter ${c.n}</span></div><div><h3>${x[0]}</h3><p class="d">${x[1]}</p></div><dl>${L[l].map((t,i)=>`<dt>${t}</dt><dd>${x[i+2].join(l=='ja'?'・':'、')}</dd>`).join('')}</dl></article>`};
-document.getElementById('ch').innerHTML=C.map(c=>card(c,'zh')+card(c,'tw')+card(c,'ja')).join('');
-
 const LG={zh:['zh-CN','yymmdd · 简体中文'],tw:['zh-TW','yymmdd · 繁體中文'],ja:['ja','yymmdd · 日本語']};
-const setLang=l=>{const h=document.documentElement;h.className=l;h.lang=LG[l][0];for(const k in LG)document.getElementById('b-'+k).setAttribute('aria-pressed',k==l);document.title=LG[l][1]};
+const root=document.documentElement,menu=document.getElementById('menu'),open=document.getElementById('open');
+const setLang=l=>{root.className=l;root.lang=LG[l][0];document.title=LG[l][1];document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set==l))};
 const fromHash=()=>{const h=location.hash.slice(1);if(LG[h]){setLang(h);return true}return false};
 const nav=(navigator.language||'').toLowerCase();
 if(!fromHash())setLang(nav.startsWith('ja')?'ja':/^zh-(tw|hk|mo|hant)/.test(nav)?'tw':'zh');
 addEventListener('hashchange',fromHash);
-for(const k in LG)document.getElementById('b-'+k).addEventListener('click',()=>{setLang(k);try{history.replaceState(null,'','#'+k)}catch(e){}});
+const show=v=>{menu.classList.toggle('on',v);document.body.classList.toggle('lock',v);open.setAttribute('aria-expanded',v);if(v)document.getElementById('close').focus();else open.focus()};
+open.addEventListener('click',()=>show(true));
+document.getElementById('lg').addEventListener('click',()=>show(true));
+document.getElementById('close').addEventListener('click',()=>show(false));
+addEventListener('keydown',e=>{if(e.key=='Escape'&&menu.classList.contains('on'))show(false)});
+document.querySelectorAll('[data-set]').forEach(b=>b.addEventListener('click',()=>{const l=b.dataset.set;setLang(l);try{history.replaceState(null,'','#'+l)}catch(e){}show(false)}));
+document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const t=document.getElementById(a.dataset.go);show(false);if(t)t.scrollIntoView({behavior:'smooth'})}));
 }
 </script>
 </body>
